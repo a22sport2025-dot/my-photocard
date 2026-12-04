@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>ফটোকার্ড মেকার — ৫ সেকেন্ডে নিউজ কার্ড ও AI আর্টিকেল</title>
+  <title>ফটোকার্ড স্টুডিও — ৩১টি প্রো টেমপ্লেট ও AI আর্টিকেল</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232563eb'/><text x='50%25' y='67%25' font-size='56' text-anchor='middle' fill='white'>📰</text></svg>"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -23,13 +23,10 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
+      background: var(--bg); color: var(--text); min-height: 100vh;
     }
     .hidden { display: none !important; }
 
-    /* Shared Buttons & Inputs */
     .btn {
       padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border);
       background: var(--surface); color: var(--text); font-family: inherit;
@@ -44,7 +41,7 @@
     .btn-success:hover { background: #047857; }
     .btn-danger { background: #fee2e2; color: var(--danger); border-color: #fecaca; }
 
-    /* LANDING PAGE (Video Style) */
+    /* LANDING */
     .landing-nav {
       background: #fff; border-bottom: 1px solid var(--border);
       padding: 14px 32px; display: flex; align-items: center; justify-content: space-between;
@@ -57,28 +54,26 @@
       width: 34px; height: 34px; border-radius: 8px; background: var(--primary);
       color: #fff; display: grid; place-items: center; font-size: 16px;
     }
-    .landing-links { display: flex; gap: 18px; align-items: center; }
-    .landing-links button.link-btn {
+    .landing-links { display: flex; gap: 16px; align-items: center; }
+    .landing-links .link-btn {
       background: none; border: none; font-family: inherit; font-size: 15px;
       font-weight: 600; color: var(--muted); cursor: pointer;
     }
-    .landing-links button.link-btn:hover { color: var(--primary); }
-
     .hero {
-      max-width: 1180px; margin: 0 auto; padding: 60px 24px;
-      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center;
+      max-width: 1180px; margin: 0 auto; padding: 54px 24px;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 44px; align-items: center;
     }
     @media (max-width: 900px) {
-      .hero { grid-template-columns: 1fr; padding: 36px 18px; text-align: center; }
+      .hero { grid-template-columns: 1fr; padding: 32px 18px; text-align: center; }
       .hero-checks { justify-content: center; }
     }
     .hero-tag {
       display: inline-block; background: #eff6ff; color: var(--primary);
-      padding: 5px 12px; border-radius: 20px; font-size: 13px; font-weight: 700; margin-bottom: 16px;
+      padding: 5px 12px; border-radius: 20px; font-size: 13px; font-weight: 700; margin-bottom: 14px;
     }
-    .hero h1 { font-size: clamp(32px, 5vw, 50px); line-height: 1.22; font-weight: 800; margin-bottom: 16px; }
+    .hero h1 { font-size: clamp(30px, 4.8vw, 48px); line-height: 1.22; font-weight: 800; margin-bottom: 14px; }
     .hero h1 span { color: var(--primary); }
-    .hero p { font-size: 17px; color: var(--muted); line-height: 1.65; margin-bottom: 26px; }
+    .hero p { font-size: 16px; color: var(--muted); line-height: 1.65; margin-bottom: 24px; }
     .hero-box {
       background: #fff; padding: 8px; border-radius: 14px; border: 1px solid var(--border);
       box-shadow: 0 12px 30px rgba(15,23,42,0.06); display: flex; gap: 8px; flex-wrap: wrap;
@@ -87,47 +82,23 @@
       flex: 1; min-width: 220px; border: none; padding: 12px 14px;
       font-family: inherit; font-size: 15px; outline: none;
     }
-    .hero-checks {
-      display: flex; gap: 18px; margin-top: 16px; font-size: 14px; color: #334155; flex-wrap: wrap;
-    }
-    .hero-preview-card {
-      background: #fff; padding: 18px; border-radius: 20px;
-      box-shadow: 0 24px 50px rgba(15,23,42,0.12); border: 1px solid var(--border);
-    }
-    .sample-card {
-      background: #064e3b; border-radius: 14px; overflow: hidden; color: #fff; text-align: center;
-    }
-    .sample-card-top { padding: 20px 16px 12px; }
-    .sample-card-top h3 { font-size: 20px; margin-bottom: 12px; }
-    .sample-card-top h3 span { color: #facc15; }
-    .sample-photo {
-      height: 180px; margin: 0 16px 14px; border-radius: 10px;
-      background: linear-gradient(135deg, #1e293b, #334155);
-      display: grid; place-items: center; color: #cbd5e1; font-size: 14px;
-    }
-    .sample-footer {
-      background: #fff; color: #064e3b; padding: 10px 16px;
-      display: flex; justify-content: space-between; font-size: 13px; font-weight: 700;
-    }
+    .hero-checks { display: flex; gap: 16px; margin-top: 16px; font-size: 14px; color: #334155; flex-wrap: wrap; }
 
-    /* EDITOR WORKSPACE */
+    /* EDITOR */
     .topbar {
       background: #fff; border-bottom: 1px solid var(--border);
       padding: 8px 16px; display: flex; flex-wrap: wrap;
       align-items: center; justify-content: space-between; gap: 10px;
       position: sticky; top: 0; z-index: 50;
     }
-    .link-bar { display: flex; flex: 1; max-width: 600px; gap: 6px; flex-wrap: wrap; }
+    .link-bar { display: flex; flex: 1; max-width: 580px; gap: 6px; flex-wrap: wrap; }
     .link-bar input {
       flex: 1; min-width: 190px; padding: 7px 11px; border: 1px solid var(--border);
       border-radius: 8px; font-family: inherit; font-size: 13px; outline: none;
     }
     .top-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
 
-    .workspace {
-      display: grid; grid-template-columns: 76px 1fr 390px;
-      min-height: calc(100vh - 57px);
-    }
+    .workspace { display: grid; grid-template-columns: 76px 1fr 400px; min-height: calc(100vh - 57px); }
     .sidebar-nav {
       background: #fff; border-right: 1px solid var(--border);
       display: flex; flex-direction: column; padding: 12px 6px; gap: 6px;
@@ -154,9 +125,8 @@
       padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border);
       background: #f8fafc; cursor: pointer; font-family: inherit; font-size: 12px; font-weight: 600;
     }
-    .tool-btn:hover { background: #e2e8f0; }
     .canvas-wrapper {
-      width: 500px; max-width: 100%; box-shadow: 0 20px 40px rgba(15,23,42,0.14);
+      width: 480px; max-width: 100%; box-shadow: 0 20px 40px rgba(15,23,42,0.14);
       border-radius: 12px; overflow: hidden; background: #fff; transition: width 0.15s;
     }
     canvas#cardCanvas { width: 100%; height: auto; display: block; cursor: grab; touch-action: none; }
@@ -179,13 +149,13 @@
       font-size: 16px; font-weight: 700; margin-bottom: 14px;
       padding-bottom: 8px; border-bottom: 1px solid var(--border);
     }
-    .form-group { margin-bottom: 14px; }
+    .form-group { margin-bottom: 13px; }
     .form-label {
       display: flex; justify-content: space-between; align-items: center;
-      font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #334155;
+      font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #334155;
     }
     textarea, select, input[type="text"], input[type="password"] {
-      width: 100%; padding: 9px 11px; border: 1px solid var(--border);
+      width: 100%; padding: 8px 10px; border: 1px solid var(--border);
       border-radius: 8px; font-family: inherit; font-size: 14px; outline: none;
     }
     textarea:focus, select:focus, input[type="text"]:focus, input[type="password"]:focus { border-color: var(--primary); }
@@ -220,14 +190,14 @@
     .tpl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .tpl-card {
       border: 2px solid var(--border); border-radius: 10px; padding: 8px;
-      cursor: pointer; text-align: center; font-size: 12px; font-weight: 600;
+      cursor: pointer; text-align: left; font-size: 12px; font-weight: 600;
+      display: flex; flex-direction: column; gap: 4px;
     }
     .tpl-card.active { border-color: var(--primary); background: #eff6ff; }
-    .tpl-preview { height: 52px; border-radius: 6px; margin-bottom: 6px; position: relative; overflow: hidden; }
+    .tpl-preview { height: 52px; border-radius: 6px; position: relative; overflow: hidden; border: 1px solid #cbd5e1; }
+    .tpl-meta { font-size: 10px; color: var(--muted); font-weight: 500; display: flex; justify-content: space-between; }
 
-    .status-box {
-      font-size: 12px; margin-top: 8px; padding: 8px 10px; border-radius: 8px; display: none; line-height: 1.45;
-    }
+    .status-box { font-size: 12px; margin-top: 8px; padding: 8px 10px; border-radius: 8px; display: none; line-height: 1.45; }
     .status-box.info { display: block; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
     .status-box.ok { display: block; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
     .status-box.err { display: block; background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
@@ -241,9 +211,7 @@
       background: #fff; border-radius: 14px; max-width: 760px; width: 100%;
       max-height: 84vh; overflow-y: auto; padding: 22px;
     }
-    .saved-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 14px;
-    }
+    .saved-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 14px; }
     .saved-item {
       border: 1px solid var(--border); border-radius: 10px; padding: 12px;
       display: flex; flex-direction: column; gap: 8px; justify-content: space-between;
@@ -252,7 +220,7 @@
 </head>
 <body>
 
-  <!-- VIEW 1: LANDING PAGE -->
+  <!-- LANDING VIEW -->
   <div id="landingView">
     <nav class="landing-nav">
       <div class="brand">
@@ -267,9 +235,9 @@
 
     <section class="hero">
       <div>
-        <span class="hero-tag">নিউজ + AI আর্টিকেল রাইটার</span>
-        <h1>নিউজ লিংক দিন, <span>৫ সেকেন্ডে ফটো কার্ড</span> ও আর্টিকেল</h1>
-        <p>বাংলা নিউজ পেজ ও পোর্টালের জন্য সবচেয়ে সহজ ফটোকার্ড মেকার। কোনো ডিজাইন জ্ঞান লাগবে না — লিংক দিন, টেমপ্লেট বাছুন, AI দিয়ে আর্টিকেল লিখুন ও ডাউনলোড করুন।</p>
+        <span class="hero-tag">৩১টি প্রো টেমপ্লেট + AI আর্টিকেল রাইটার</span>
+        <h1>নিউজ লিংক দিন, <span>৫ সেকেন্ডে ফটো কার্ড</span> ও উক্তি পোস্টার</h1>
+        <p>নিউজ পেজ, কোট পোস্টার ও পোর্টালের জন্য সেরা বাংলা ফটোকার্ড মেকার। লিংক দিন অথবা নিজের ছবি ও উক্তি বসিয়ে তৈরি করুন — সাথে থাকছে ১ ক্লিকে AI আর্টিকেল রাইটার।</p>
 
         <div class="hero-box">
           <input id="heroUrlInput" type="text" placeholder="এখানে নিউজের লিংক পেস্ট করুন..."/>
@@ -277,29 +245,30 @@
         </div>
 
         <div class="hero-checks">
-          <span>✅ সম্পূর্ণ ফ্রি</span>
-          <span>✅ লগইন লাগবে না</span>
+          <span>✅ ৩১টি রেডি টেমপ্লেট</span>
+          <span>✅ ১:১ ও ৪:৫ সাইজ</span>
           <span>✅ HD ডাউনলোড</span>
           <span>✅ ১ ক্লিকে AI আর্টিকেল</span>
         </div>
       </div>
 
-      <div class="hero-preview-card">
-        <div class="sample-card">
-          <div class="sample-card-top">
-            <h3>ডেঙ্গু কেড়ে নিলো <span>আরও ৬</span> জনের প্রাণ</h3>
+      <div style="background:#fff;padding:16px;border-radius:18px;border:1px solid var(--border);box-shadow:0 20px 45px rgba(15,23,42,0.1);">
+        <div style="background:#0f172a;border-radius:12px;padding:24px;color:#fff;text-align:center;">
+          <span style="background:#dc2626;padding:4px 12px;border-radius:20px;font-size:12px;font-weight:700;">ব্রেকিং ও উক্তি কার্ড</span>
+          <h3 style="margin:16px 0;font-size:21px;">সব ৩১টি ডিজাইন এখন <span style="color:#facc15;">এক জায়গায়</span></h3>
+          <div style="height:150px;background:#1e293b;border-radius:10px;border:2px solid #eab308;display:grid;place-items:center;color:#94a3b8;font-size:14px;">
+            পছন্দের টেমপ্লেট বাছুন ও নিজের ছবি বসান
           </div>
-          <div class="sample-photo">লাইভ ফটোকার্ড প্রিভিউ (১২০০ × ১২০০ HD)</div>
-          <div class="sample-footer">
-            <span>📅 আজকের তারিখ</span>
-            <span>বিস্তারিত কমেন্টে</span>
+          <div style="margin-top:14px;display:flex;justify-content:space-between;font-size:12px;color:#cbd5e1;">
+            <span>১২০০×১২০০ / ১২০০×১৫০০</span>
+            <span>সম্পূর্ণ কাস্টমাইজযোগ্য</span>
           </div>
         </div>
       </div>
     </section>
   </div>
 
-  <!-- VIEW 2: EDITOR -->
+  <!-- EDITOR VIEW -->
   <div id="editorView" class="hidden">
     <header class="topbar">
       <div class="brand" id="backHomeBtn" style="font-size:16px;">
@@ -351,10 +320,10 @@
       <aside class="right-panel" id="rightPanel">
         <!-- TAB 1: TEXT -->
         <div class="panel-section active" id="tab-text">
-          <div class="panel-title">শিরোনাম ও টেক্সট</div>
+          <div class="panel-title">টেক্সট ও উক্তি এডিট</div>
           <div class="form-group">
-            <label class="form-label">শিরোনাম (Headline)</label>
-            <textarea id="headlineInput" rows="3">পল্লবী ও মহাখালীতে বাসে আগুন</textarea>
+            <label class="form-label">শিরোনাম / মূল উক্তি (Caption)</label>
+            <textarea id="headlineInput" rows="3">ছোট বাজেটের চেয়েও সময়, শ্রম এবং সঠিক প্রতিভা অনেক বেশি মূল্যবান।</textarea>
           </div>
           <div class="form-group">
             <label class="form-label">
@@ -365,27 +334,41 @@
           </div>
           <div class="form-group">
             <label class="form-label">
-              <span>সাব-হেডিং</span>
+              <span>বক্তার নাম / সাব-হেডিং</span>
               <button class="btn" onclick="clearField('subheadInput','subhead')" style="padding:2px 8px;font-size:11px;">মুছুন</button>
             </label>
-            <input id="subheadInput" type="text" placeholder="যেমন: নিজস্ব প্রতিবেদক"/>
+            <input id="subheadInput" type="text" value="নোমান হোসেন"/>
           </div>
           <div class="form-group">
             <label class="form-label">
-              <span>ক্যাটাগরি ব্যাজ</span>
+              <span>পদবী / পরিচিতি লাইন</span>
+              <button class="btn" onclick="clearField('designationInput','designation')" style="padding:2px 8px;font-size:11px;">মুছুন</button>
+            </label>
+            <input id="designationInput" type="text" value="প্রতিষ্ঠাতা ও ক্রিয়েটর"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label">
+              <span>প্রশ্ন (প্রশ্নোত্তর কার্ডের জন্য)</span>
+              <button class="btn" onclick="clearField('questionInput','question')" style="padding:2px 8px;font-size:11px;">মুছুন</button>
+            </label>
+            <input id="questionInput" type="text" value="তরুণদের জন্য আপনার সেরা পরামর্শ কী?"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label">
+              <span>ক্যাটাগরি ব্যাজ / ট্যাগ</span>
               <button class="btn" onclick="clearField('badgeInput','badge')" style="padding:2px 8px;font-size:11px;">মুছুন</button>
             </label>
-            <input id="badgeInput" type="text" value="এইমাত্র পাওয়া"/>
+            <input id="badgeInput" type="text" value="উক্তি"/>
           </div>
           <div class="form-group">
             <label class="form-label">
-              <span>নিচের ফুটার লেখা (CTA)</span>
+              <span>ফুটার বাটন লেখা (CTA)</span>
               <button class="btn" onclick="clearField('footerCtaInput','footerCta')" style="padding:2px 8px;font-size:11px;">মুছুন</button>
             </label>
             <input id="footerCtaInput" type="text" value="বিস্তারিত কমেন্টে"/>
           </div>
           <div class="form-group">
-            <label class="form-label">ওয়েবসাইট / পোর্টালের নাম</label>
+            <label class="form-label">ওয়েবসাইট / সোর্স নাম</label>
             <input id="sourceInput" type="text" value="newsportal.com"/>
           </div>
         </div>
@@ -393,6 +376,13 @@
         <!-- TAB 2: STYLE -->
         <div class="panel-section" id="tab-style">
           <div class="panel-title">স্টাইল ও ফন্ট</div>
+          <div class="form-group">
+            <label class="form-label">ক্যানভাস সাইজ</label>
+            <div class="pill-group" id="aspectGroup">
+              <button class="pill-btn active" data-h="1200">১২০০×১২০০ (বর্গাকার)</button>
+              <button class="pill-btn" data-h="1500">১২০০×১৫০০ (পোস্টার)</button>
+            </div>
+          </div>
           <div class="form-group">
             <label class="form-label">লাইন মোড</label>
             <div class="pill-group" id="lineModeGroup">
@@ -416,8 +406,8 @@
             <input id="customFontInput" type="file" accept=".ttf,.otf,.woff,.woff2"/>
           </div>
           <div class="form-group">
-            <label class="form-label"><span>লেখার সাইজ</span><span id="fontSizeVal">৬৪ px</span></label>
-            <input id="fontSizeRange" type="range" min="36" max="100" value="64"/>
+            <label class="form-label"><span>লেখার সাইজ</span><span id="fontSizeVal">৪৪ px</span></label>
+            <input id="fontSizeRange" type="range" min="30" max="96" value="44"/>
           </div>
           <div class="form-group">
             <label class="form-label"><span>লাইন স্পেসিং</span><span id="lineHeightVal">১.৩৫</span></label>
@@ -426,7 +416,7 @@
           <div class="form-group">
             <label class="form-label">
               <span>লেখার ছায়া (Shadow)</span>
-              <input id="textShadowToggle" type="checkbox" checked/>
+              <input id="textShadowToggle" type="checkbox"/>
             </label>
           </div>
           <div class="form-group">
@@ -445,7 +435,7 @@
               <div class="swatch active" data-color="#facc15" style="background:#facc15"></div>
               <div class="swatch" data-color="#fb923c" style="background:#fb923c"></div>
               <div class="swatch" data-color="#4ade80" style="background:#4ade80"></div>
-              <div class="swatch" data-color="#f43f5e" style="background:#f43f5e"></div>
+              <div class="swatch" data-color="#e11d48" style="background:#e11d48"></div>
               <input id="highlightColorPicker" type="color" value="#facc15"/>
             </div>
           </div>
@@ -453,24 +443,29 @@
 
         <!-- TAB 3: IMAGE -->
         <div class="panel-section" id="tab-image">
-          <div class="panel-title">নিউজের ছবি</div>
+          <div class="panel-title">আপনার ছবি পরিবর্তন ও সেভ</div>
           <div class="form-group">
-            <label class="form-label">নিজের ছবি দিন</label>
+            <label class="form-label">নিজের ছবি আপলোড করুন</label>
             <input id="photoUploadInput" type="file" accept="image/*"/>
+            <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap;">
+              <button class="btn btn-primary" id="saveDefaultPhotoBtn" style="flex:1;">💾 ডিফল্ট ছবি হিসেবে সেভ করুন</button>
+              <button class="btn" id="clearDefaultPhotoBtn">মুছুন</button>
+            </div>
+            <div id="defaultPhotoStatus" class="status-box"></div>
           </div>
           <div class="form-group">
             <label class="form-label"><span>জুম</span><span id="photoZoomVal">১০০%</span></label>
-            <input id="photoZoomRange" type="range" min="0.8" max="2.5" step="0.05" value="1"/>
+            <input id="photoZoomRange" type="range" min="0.6" max="2.8" step="0.05" value="1"/>
           </div>
           <div class="form-group">
             <label class="form-label">ডানে-বামে (X)</label>
-            <input id="photoXRange" type="range" min="-400" max="400" value="0"/>
+            <input id="photoXRange" type="range" min="-450" max="450" value="0"/>
           </div>
           <div class="form-group">
             <label class="form-label">উপরে-নিচে (Y)</label>
-            <input id="photoYRange" type="range" min="-400" max="400" value="0"/>
+            <input id="photoYRange" type="range" min="-450" max="450" value="0"/>
           </div>
-          <button class="btn" id="resetPhotoBtn">ছবি আগের মতো করুন</button>
+          <button class="btn" id="resetPhotoBtn">ছবি রিসেট করুন</button>
         </div>
 
         <!-- TAB 4: LOGO -->
@@ -499,20 +494,20 @@
           </div>
           <div class="form-group">
             <label class="form-label">লোগোর সাইজ</label>
-            <input id="logoSizeRange" type="range" min="60" max="220" value="110"/>
+            <input id="logoSizeRange" type="range" min="50" max="200" value="95"/>
           </div>
         </div>
 
-        <!-- TAB 5: TEMPLATE -->
+        <!-- TAB 5: TEMPLATE (ALL 31) -->
         <div class="panel-section" id="tab-template">
-          <div class="panel-title">টেমপ্লেট বদলান</div>
-          <input id="tplSearchInput" type="text" placeholder="টেমপ্লেট খুঁজুন..."/>
+          <div class="panel-title">৩১টি প্রো ও ক্লাসিক টেমপ্লেট</div>
+          <input id="tplSearchInput" type="text" placeholder="টেমপ্লেটের নাম লিখুন..."/>
           <div class="cat-pills" id="tplCategoryPills">
-            <button class="cat-pill active" data-cat="all">সব (১২)</button>
-            <button class="cat-pill" data-cat="classic">ক্লাসিক</button>
+            <button class="cat-pill active" data-cat="all">সব (৩১)</button>
+            <button class="cat-pill" data-cat="quote">মতামত ও উক্তি</button>
             <button class="cat-pill" data-cat="breaking">ব্রেকিং নিউজ</button>
-            <button class="cat-pill" data-cat="dark">ডার্ক</button>
-            <button class="cat-pill" data-cat="modern">মডার্ন</button>
+            <button class="cat-pill" data-cat="news">জাতীয় ও খবর</button>
+            <button class="cat-pill" data-cat="classic">ক্লাসিক (আগের)</button>
           </div>
           <div class="tpl-grid" id="templateGrid"></div>
         </div>
@@ -550,7 +545,7 @@
               <span>তৈরি হওয়া লেখা</span>
               <button class="btn" id="copyArticleBtn" style="padding:2px 8px;font-size:11px;">📋 কপি করুন</button>
             </label>
-            <textarea id="articleOutput" rows="10" placeholder="এখানে আপনার নতুন লেখা আর্টিকেলটি দেখাবে..."></textarea>
+            <textarea id="articleOutput" rows="9" placeholder="এখানে আপনার নতুন লেখা আর্টিকেলটি দেখাবে..."></textarea>
           </div>
         </div>
 
@@ -567,9 +562,6 @@
           <div class="form-group">
             <label class="form-label"><span>কোয়ালিটি</span><span id="qualityVal">৯২%</span></label>
             <input id="qualityRange" type="range" min="0.4" max="1.0" step="0.02" value="0.92"/>
-          </div>
-          <div class="form-group" style="font-size:13px;color:#64748b;background:#f8fafc;padding:10px;border-radius:8px;">
-            রেজোলিউশন: <b>১২০০ × ১২০০ px</b> (সোশ্যাল মিডিয়া পোস্ট ও প্রিন্টের জন্য প্রস্তুত)
           </div>
           <button class="btn btn-primary" id="exportDownloadBtn" style="width:100%;padding:12px;">
             কার্ড ডাউনলোড করুন
@@ -593,36 +585,61 @@
 
   <script>
     const TEMPLATES = [
-      { id: 'green-classic', name: 'সবুজ টেমপ্লেট', cat: 'classic', bg: '#064e3b', footerBg: '#ffffff', footerText: '#064e3b', badgeBg: '#dc2626', badgeText: '#fff', text: '#ffffff', layout: 'top-text' },
-      { id: 'red-breaking', name: 'ব্রেকিং লাল', cat: 'breaking', bg: '#991b1b', footerBg: '#ffffff', footerText: '#991b1b', badgeBg: '#facc15', badgeText: '#000', text: '#ffffff', layout: 'top-text' },
-      { id: 'midnight-dark', name: 'মিডনাইট ডার্ক', cat: 'dark', bg: '#0f172a', footerBg: '#1e293b', footerText: '#e2e8f0', badgeBg: '#ef4444', badgeText: '#fff', text: '#ffffff', layout: 'top-text' },
-      { id: 'clean-white', name: 'সাদা ক্লিন', cat: 'classic', bg: '#ffffff', footerBg: '#f1f5f9', footerText: '#0f172a', badgeBg: '#2563eb', badgeText: '#fff', text: '#0f172a', layout: 'top-text' },
-      { id: 'photo-top-red', name: 'ছবি-উপরে ব্রেকিং', cat: 'breaking', bg: '#7f1d1d', footerBg: '#0f172a', footerText: '#ffffff', badgeBg: '#facc15', badgeText: '#000', text: '#ffffff', layout: 'photo-top' },
-      { id: 'photo-top-dark', name: 'স্লাইড ডার্ক', cat: 'dark', bg: '#111827', footerBg: '#030712', footerText: '#e5e7eb', badgeBg: '#e11d48', badgeText: '#fff', text: '#ffffff', layout: 'photo-top' },
-      { id: 'navy-news', name: 'নেভি নিউজ', cat: 'modern', bg: '#1e3a8a', footerBg: '#ffffff', footerText: '#1e3a8a', badgeBg: '#f97316', badgeText: '#fff', text: '#ffffff', layout: 'top-text' },
-      { id: 'emerald-bottom', name: 'মডার্ন এমারেল্ড', cat: 'modern', bg: '#065f46', footerBg: '#ecfdf5', footerText: '#065f46', badgeBg: '#facc15', badgeText: '#000', text: '#ffffff', layout: 'photo-top' },
-      { id: 'crimson-alert', name: 'জরুরি অ্যালার্ট', cat: 'breaking', bg: '#b91c1c', footerBg: '#fef2f2', footerText: '#991b1b', badgeBg: '#000000', badgeText: '#fff', text: '#ffffff', layout: 'top-text' },
-      { id: 'royal-purple', name: 'রয়্যাল পার্পল', cat: 'modern', bg: '#4c1d95', footerBg: '#ffffff', footerText: '#4c1d95', badgeBg: '#ec4899', badgeText: '#fff', text: '#ffffff', layout: 'top-text' },
-      { id: 'gold-dark', name: 'গোল্ডেন ডার্ক', cat: 'dark', bg: '#18181b', footerBg: '#27272a', footerText: '#facc15', badgeBg: '#eab308', badgeText: '#000', text: '#ffffff', layout: 'photo-top' },
-      { id: 'teal-classic', name: 'টিল পোর্টাল', cat: 'classic', bg: '#115e59', footerBg: '#ffffff', footerText: '#115e59', badgeBg: '#f43f5e', badgeText: '#fff', text: '#ffffff', layout: 'top-text' }
+      // ১৯টি নতুন প্রো টেমপ্লেট
+      { id: 'nbr-quote', name: 'NBR উক্তি', cat: 'quote', h: 1200, preview: 'linear-gradient(135deg,#e2e8f0 50%,#831843 50%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 44 },
+      { id: 'speech-bubble', name: 'স্পিচ বাবল উক্তি', cat: 'quote', h: 1500, preview: 'linear-gradient(135deg,#3b1c0a,#1c0d04)', text: '#ffffff', hl: '#fb923c', font: 'Hind Siliguri', size: 48 },
+      { id: 'chamfered-geo', name: 'চ্যাম্ফার্ড জ্যামিতিক', cat: 'quote', h: 1200, preview: 'linear-gradient(135deg,#b91c1c 60%,#f3f4f6 60%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 42 },
+      { id: 'exec-green', name: 'এক্সিকিউটিভ গ্রিন বক্স', cat: 'quote', h: 1200, preview: 'linear-gradient(135deg,#1e3a2f 55%,#f1f5f9 55%)', text: '#ffffff', hl: '#86efac', font: 'Hind Siliguri', size: 42 },
+      { id: 'qa-split', name: 'প্রশ্নোত্তর ও পডকাস্ট', cat: 'quote', h: 1500, preview: 'linear-gradient(180deg,#f8fafc 45%,#450a0a 45%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 44 },
+      { id: 'press-halftone', name: 'প্রেস হাফটোন উক্তি', cat: 'news', h: 1200, preview: 'linear-gradient(135deg,#f8fafc 60%,#ea580c 60%)', text: '#0f172a', hl: '#ea580c', font: 'Hind Siliguri', size: 44 },
+      { id: 'literary-cream', name: 'সাহিত্য ও বইয়ের উক্তি', cat: 'quote', h: 1500, preview: 'linear-gradient(180deg,#f5f5f4,#e7e5e4)', text: '#1c1917', hl: '#dc2626', font: 'Noto Serif Bengali', size: 52 },
+      { id: 'neon-magenta', name: 'নিয়ন-ম্যাজেন্টা কোট', cat: 'quote', h: 1200, preview: 'linear-gradient(135deg,#09090b,#86198f)', text: '#ffffff', hl: '#f472b6', font: 'Hind Siliguri', size: 44 },
+      { id: 'classic-red-breaking', name: 'ক্লাসিক লাল ব্রেকিং', cat: 'breaking', h: 1200, preview: 'linear-gradient(180deg,#7f1d1d 70%,#ffffff 70%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 58 },
+      { id: 'full-bleed-dark', name: 'ফুল-ব্লিড ডার্ক স্পটলাইট', cat: 'breaking', h: 1200, preview: 'linear-gradient(180deg,#334155,#020617)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 54 },
+      { id: 'tv-broadcast', name: 'টিভি ব্রডকাস্ট টিকার', cat: 'news', h: 1200, preview: 'linear-gradient(180deg,#020617 80%,#eab308 80%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 50 },
+      { id: 'editorial-broadsheet', name: 'এডিটোরিয়াল ব্রডশিট', cat: 'news', h: 1200, preview: 'linear-gradient(180deg,#faf7f2 80%,#1c1917 80%)', text: '#1c1917', hl: '#b45309', font: 'Noto Serif Bengali', size: 48 },
+      { id: 'emerald-framed', name: 'এমারেল্ড ফ্রেমড বক্স', cat: 'breaking', h: 1200, preview: 'linear-gradient(180deg,#022c22,#064e3b)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 50 },
+      { id: 'classic-spotlight-quote', name: 'ক্লাসিক স্পটলাইট উক্তি', cat: 'quote', h: 1200, preview: 'linear-gradient(180deg,#0f172a,#1e1b4b)', text: '#ffffff', hl: '#fb923c', font: 'Hind Siliguri', size: 46 },
+      { id: 'split-header-badge', name: 'স্প্লিট হেডার ব্যাজ', cat: 'news', h: 1200, preview: 'linear-gradient(180deg,#2563eb 15%,#ffffff 15%,#ffffff 85%,#020617 85%)', text: '#0f172a', hl: '#2563eb', font: 'Hind Siliguri', size: 48 },
+      { id: 'wave-editorial', name: 'ওয়েভ এডিটোরিয়াল উক্তি', cat: 'quote', h: 1500, preview: 'linear-gradient(135deg,#ffffff 55%,#6d28d9 55%)', text: '#0f172a', hl: '#6d28d9', font: 'Hind Siliguri', size: 46 },
+      { id: 'violet-lime', name: 'ভায়োলেট-লাইম মডার্ন', cat: 'quote', h: 1500, preview: 'linear-gradient(135deg,#4c1d95,#6d28d9)', text: '#0f172a', hl: '#2563eb', font: 'Hind Siliguri', size: 42 },
+      { id: 'dark-glass-rating', name: 'ডার্ক গ্লাস ও রেটিং', cat: 'quote', h: 1500, preview: 'linear-gradient(180deg,#020617,#1e3a8a)', text: '#e2e8f0', hl: '#38bdf8', font: 'Hind Siliguri', size: 42 },
+      { id: 'gradient-drama', name: 'গ্রেডিয়েন্ট ড্রামা উক্তি', cat: 'quote', h: 1500, preview: 'linear-gradient(135deg,#1d4ed8,#0f172a)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 48 },
+
+      // আগের ১২টি ক্লাসিক ও মডার্ন টেমপ্লেট
+      { id: 'green-classic', name: 'সবুজ টেমপ্লেট', cat: 'classic', h: 1200, preview: 'linear-gradient(180deg,#064e3b 80%,#ffffff 80%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 58, classicLayout: 'top-text', bg: '#064e3b', footerBg: '#ffffff', footerText: '#064e3b', badgeBg: '#dc2626', badgeText: '#ffffff' },
+      { id: 'red-breaking', name: 'ব্রেকিং লাল (আগের)', cat: 'breaking', h: 1200, preview: 'linear-gradient(180deg,#991b1b 80%,#ffffff 80%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 58, classicLayout: 'top-text', bg: '#991b1b', footerBg: '#ffffff', footerText: '#991b1b', badgeBg: '#facc15', badgeText: '#000000' },
+      { id: 'midnight-dark', name: 'মিডনাইট ডার্ক', cat: 'classic', h: 1200, preview: 'linear-gradient(180deg,#0f172a 80%,#1e293b 80%)', text: '#ffffff', hl: '#38bdf8', font: 'Hind Siliguri', size: 58, classicLayout: 'top-text', bg: '#0f172a', footerBg: '#1e293b', footerText: '#e2e8f0', badgeBg: '#ef4444', badgeText: '#ffffff' },
+      { id: 'clean-white', name: 'সাদা ক্লিন', cat: 'classic', h: 1200, preview: 'linear-gradient(180deg,#ffffff 80%,#f1f5f9 80%)', text: '#0f172a', hl: '#2563eb', font: 'Hind Siliguri', size: 58, classicLayout: 'top-text', bg: '#ffffff', footerBg: '#f1f5f9', footerText: '#0f172a', badgeBg: '#2563eb', badgeText: '#ffffff' },
+      { id: 'photo-top-red', name: 'ছবি-উপরে ব্রেকিং', cat: 'breaking', h: 1200, preview: 'linear-gradient(180deg,#334155 45%,#7f1d1d 45%,#7f1d1d 85%,#0f172a 85%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 54, classicLayout: 'photo-top', bg: '#7f1d1d', footerBg: '#0f172a', footerText: '#ffffff', badgeBg: '#facc15', badgeText: '#000000' },
+      { id: 'photo-top-dark', name: 'স্লাইড ডার্ক', cat: 'news', h: 1200, preview: 'linear-gradient(180deg,#334155 45%,#111827 45%,#111827 85%,#030712 85%)', text: '#ffffff', hl: '#38bdf8', font: 'Hind Siliguri', size: 54, classicLayout: 'photo-top', bg: '#111827', footerBg: '#030712', footerText: '#e5e7eb', badgeBg: '#e11d48', badgeText: '#ffffff' },
+      { id: 'navy-news', name: 'নেভি নিউজ', cat: 'classic', h: 1200, preview: 'linear-gradient(180deg,#1e3a8a 80%,#ffffff 80%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 58, classicLayout: 'top-text', bg: '#1e3a8a', footerBg: '#ffffff', footerText: '#1e3a8a', badgeBg: '#f97316', badgeText: '#ffffff' },
+      { id: 'emerald-bottom', name: 'মডার্ন এমারেল্ড', cat: 'classic', h: 1200, preview: 'linear-gradient(180deg,#334155 45%,#065f46 45%,#065f46 85%,#ecfdf5 85%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 54, classicLayout: 'photo-top', bg: '#065f46', footerBg: '#ecfdf5', footerText: '#065f46', badgeBg: '#facc15', badgeText: '#000000' },
+      { id: 'crimson-alert', name: 'জরুরি অ্যালার্ট', cat: 'breaking', h: 1200, preview: 'linear-gradient(180deg,#b91c1c 80%,#fef2f2 80%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 58, classicLayout: 'top-text', bg: '#b91c1c', footerBg: '#fef2f2', footerText: '#991b1b', badgeBg: '#000000', badgeText: '#ffffff' },
+      { id: 'royal-purple', name: 'রয়্যাল পার্পল', cat: 'classic', h: 1200, preview: 'linear-gradient(180deg,#4c1d95 80%,#ffffff 80%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 58, classicLayout: 'top-text', bg: '#4c1d95', footerBg: '#ffffff', footerText: '#4c1d95', badgeBg: '#ec4899', badgeText: '#ffffff' },
+      { id: 'gold-dark', name: 'গোল্ডেন ডার্ক', cat: 'news', h: 1200, preview: 'linear-gradient(180deg,#334155 45%,#18181b 45%,#18181b 85%,#27272a 85%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 54, classicLayout: 'photo-top', bg: '#18181b', footerBg: '#27272a', footerText: '#facc15', badgeBg: '#eab308', badgeText: '#000000' },
+      { id: 'teal-classic', name: 'টিল পোর্টাল', cat: 'classic', h: 1200, preview: 'linear-gradient(180deg,#115e59 80%,#ffffff 80%)', text: '#ffffff', hl: '#facc15', font: 'Hind Siliguri', size: 58, classicLayout: 'top-text', bg: '#115e59', footerBg: '#ffffff', footerText: '#115e59', badgeBg: '#f43f5e', badgeText: '#ffffff' }
     ];
 
     const canvas = document.getElementById('cardCanvas');
     const ctx = canvas.getContext('2d');
 
     const state = {
-      template: 'green-classic',
-      headline: 'পল্লবী ও মহাখালীতে বাসে আগুন',
-      highlightedIndices: [],
-      subhead: '',
-      badge: 'এইমাত্র পাওয়া',
+      template: 'nbr-quote',
+      canvasHeight: 1200,
+      headline: 'ছোট বাজেটের চেয়েও সময়, শ্রম এবং সঠিক প্রতিভা অনেক বেশি মূল্যবান।',
+      highlightedIndices: [2, 3, 5],
+      subhead: 'নোমান হোসেন',
+      designation: 'প্রতিষ্ঠাতা ও ক্রিয়েটর',
+      question: 'তরুণদের জন্য আপনার সেরা পরামর্শ কী?',
+      badge: 'উক্তি',
       footerCta: 'বিস্তারিত কমেন্টে',
       source: 'newsportal.com',
       lineMode: 'auto',
       fontFamily: 'Hind Siliguri',
-      fontSize: 64,
+      fontSize: 44,
       lineHeight: 1.35,
-      textShadow: true,
+      textShadow: false,
       textColor: '#ffffff',
       highlightColor: '#facc15',
       photoImg: null,
@@ -632,12 +649,12 @@
       logoImg: null,
       logoShape: 'original',
       logoBadge: 'none',
-      logoSize: 110,
+      logoSize: 95,
       exportFormat: 'png',
       exportQuality: 0.92
     };
 
-    let historyStack = [], historyIndex = -1, canvasDisplayWidth = 500;
+    let historyStack = [], historyIndex = -1, canvasDisplayWidth = 480;
 
     function pushHistory() {
       const snap = JSON.stringify({ ...state, photoImg: null, logoImg: null });
@@ -648,32 +665,30 @@
       historyIndex = historyStack.length - 1;
     }
 
-    function applySnapshot(snapStr) {
-      const data = JSON.parse(snapStr);
-      Object.assign(state, data, { photoImg: state.photoImg, logoImg: state.logoImg });
-      syncInputsFromState();
-      renderWordChips();
-      drawCard(false);
-    }
-
     document.getElementById('undoBtn').onclick = () => {
-      if (historyIndex > 0) { historyIndex--; applySnapshot(historyStack[historyIndex]); }
+      if (historyIndex > 0) {
+        historyIndex--;
+        Object.assign(state, JSON.parse(historyStack[historyIndex]), { photoImg: state.photoImg, logoImg: state.logoImg });
+        syncInputsFromState(); renderWordChips(); drawCard(false);
+      }
     };
     document.getElementById('redoBtn').onclick = () => {
-      if (historyIndex < historyStack.length - 1) { historyIndex++; applySnapshot(historyStack[historyIndex]); }
+      if (historyIndex < historyStack.length - 1) {
+        historyIndex++;
+        Object.assign(state, JSON.parse(historyStack[historyIndex]), { photoImg: state.photoImg, logoImg: state.logoImg });
+        syncInputsFromState(); renderWordChips(); drawCard(false);
+      }
     };
 
-    // Canvas Zoom
     function updateCanvasZoom(w) {
-      canvasDisplayWidth = Math.max(280, Math.min(800, w));
+      canvasDisplayWidth = Math.max(260, Math.min(780, w));
       document.getElementById('canvasWrapper').style.width = canvasDisplayWidth + 'px';
-      document.getElementById('canvasZoomLabel').textContent = Math.round((canvasDisplayWidth / 500) * 100) + '%';
+      document.getElementById('canvasZoomLabel').textContent = Math.round((canvasDisplayWidth / 480) * 100) + '%';
     }
-    document.getElementById('zoomInBtn').onclick = () => updateCanvasZoom(canvasDisplayWidth + 50);
-    document.getElementById('zoomOutBtn').onclick = () => updateCanvasZoom(canvasDisplayWidth - 50);
-    document.getElementById('zoomFitBtn').onclick = () => updateCanvasZoom(500);
+    document.getElementById('zoomInBtn').onclick = () => updateCanvasZoom(canvasDisplayWidth + 40);
+    document.getElementById('zoomOutBtn').onclick = () => updateCanvasZoom(canvasDisplayWidth - 40);
+    document.getElementById('zoomFitBtn').onclick = () => updateCanvasZoom(480);
 
-    // Navigation Views
     function enterEditor() {
       document.getElementById('landingView').classList.add('hidden');
       document.getElementById('editorView').classList.remove('hidden');
@@ -686,18 +701,13 @@
     document.getElementById('heroStartBtn').onclick = () => {
       const url = document.getElementById('heroUrlInput').value.trim();
       enterEditor();
-      if (url) {
-        document.getElementById('newsUrlInput').value = url;
-        fetchNewsLink();
-      }
+      if (url) { document.getElementById('newsUrlInput').value = url; fetchNewsLink(); }
     };
 
     function switchTab(tabId, scrollMobile = false) {
       document.querySelectorAll('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
       document.querySelectorAll('.panel-section').forEach(p => p.classList.toggle('active', p.id === tabId));
-      if (scrollMobile && window.innerWidth <= 1024) {
-        document.getElementById('rightPanel').scrollIntoView({ behavior: 'smooth' });
-      }
+      if (scrollMobile && window.innerWidth <= 1024) document.getElementById('rightPanel').scrollIntoView({ behavior: 'smooth' });
     }
     document.querySelectorAll('.nav-item').forEach(b => b.onclick = () => switchTab(b.dataset.tab));
 
@@ -706,171 +716,492 @@
       catch (e) { return new Date().toLocaleDateString(); }
     }
 
-    function drawRoundedRect(x, y, w, h, r) {
+    function roundRect(x, y, w, h, r) {
       ctx.beginPath();
       ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r);
       ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r);
       ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
     }
 
-    function getWrappedLines(words, maxWidth, fontSize) {
+    function chamferRect(x, y, w, h, cut) {
+      ctx.beginPath();
+      ctx.moveTo(x + cut, y); ctx.lineTo(x + w, y);
+      ctx.lineTo(x + w, y + h - cut); ctx.lineTo(x + w - cut, y + h);
+      ctx.lineTo(x, y + h); ctx.lineTo(x, y + cut); ctx.closePath();
+    }
+
+    function drawPhoto(x, y, w, h, shape = 'rect', radius = 20, placeholderBg = '#cbd5e1') {
+      ctx.save();
+      if (shape === 'circle') {
+        ctx.beginPath(); ctx.arc(x + w / 2, y + h / 2, Math.min(w, h) / 2, 0, Math.PI * 2); ctx.clip();
+      } else if (shape === 'round') {
+        roundRect(x, y, w, h, radius); ctx.clip();
+      } else {
+        ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
+      }
+
+      ctx.fillStyle = placeholderBg;
+      ctx.fillRect(x, y, w, h);
+
+      if (state.photoImg) {
+        const img = state.photoImg;
+        const base = Math.max(w / img.width, h / img.height);
+        const s = base * state.photoZoom;
+        const dw = img.width * s, dh = img.height * s;
+        ctx.drawImage(img, x + (w - dw) / 2 + Number(state.photoX), y + (h - dh) / 2 + Number(state.photoY), dw, dh);
+      } else {
+        ctx.fillStyle = 'rgba(15,23,42,0.16)';
+        const cx = x + w / 2, cy = y + h * 0.42;
+        ctx.beginPath(); ctx.arc(cx, cy, Math.min(w, h) * 0.16, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(cx, y + h * 0.88, Math.min(w, h) * 0.32, Math.min(w, h) * 0.25, 0, Math.PI, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = 'rgba(15,23,42,0.55)';
+        ctx.font = '600 24px "Hind Siliguri", sans-serif';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText('আপনার ছবি দিন', cx, y + h * 0.84);
+      }
+      ctx.restore();
+    }
+
+    function wrapWords(textStr, maxW, fontSize, isRawText = false) {
+      const words = textStr.trim().split(/\s+/).filter(Boolean);
       ctx.font = `700 ${fontSize}px "${state.fontFamily}", "Hind Siliguri", sans-serif`;
-      if (state.lineMode === '1line') return [words.map((w, i) => ({ word: w, idx: i }))];
-      if (state.lineMode === '2line' && words.length > 1) {
-        const mid = Math.ceil(words.length / 2);
-        return [
-          words.slice(0, mid).map((w, i) => ({ word: w, idx: i })),
-          words.slice(mid).map((w, i) => ({ word: w, idx: mid + i }))
-        ];
+      if (!isRawText && state.lineMode === '1line') return [words.map((w, i) => ({ word: w, idx: i }))];
+      if (!isRawText && state.lineMode === '2line' && words.length > 1) {
+        const m = Math.ceil(words.length / 2);
+        return [words.slice(0, m).map((w, i) => ({ word: w, idx: i })), words.slice(m).map((w, i) => ({ word: w, idx: m + i }))];
       }
       const lines = []; let curr = [];
       words.forEach((word, idx) => {
         const test = [...curr.map(i => i.word), word].join(' ');
-        if (ctx.measureText(test).width > maxWidth && curr.length > 0) {
-          lines.push(curr); curr = [{ word, idx }];
-        } else { curr.push({ word, idx }); }
+        if (ctx.measureText(test).width > maxW && curr.length > 0) { lines.push(curr); curr = [{ word, idx }]; }
+        else curr.push({ word, idx });
       });
       if (curr.length > 0) lines.push(curr);
       return lines;
     }
 
-    function drawPhotoInBox(boxX, boxY, boxW, boxH) {
+    function drawTextBlock(textStr, x, y, maxW, fontSize, align = 'left', color = state.textColor, hlColor = state.highlightColor, useHighlights = true) {
+      const lines = wrapWords(textStr, maxW, fontSize, !useHighlights);
+      const step = fontSize * state.lineHeight;
       ctx.save();
-      drawRoundedRect(boxX, boxY, boxW, boxH, 24);
-      ctx.clip();
-      ctx.fillStyle = '#1e293b';
-      ctx.fillRect(boxX, boxY, boxW, boxH);
-      if (state.photoImg) {
-        const img = state.photoImg;
-        const baseScale = Math.max(boxW / img.width, boxH / img.height);
-        const s = baseScale * state.photoZoom;
-        const dw = img.width * s, dh = img.height * s;
-        ctx.drawImage(img, boxX + (boxW - dw) / 2 + Number(state.photoX), boxY + (boxH - dh) / 2 + Number(state.photoY), dw, dh);
-      } else {
-        ctx.fillStyle = '#94a3b8';
-        ctx.font = '600 32px "Hind Siliguri", sans-serif';
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText('এখানে নিউজের ছবি বসবে', 600, boxY + boxH / 2);
-      }
-      ctx.restore();
-      ctx.strokeStyle = 'rgba(255,255,255,0.25)'; ctx.lineWidth = 4;
-      drawRoundedRect(boxX, boxY, boxW, boxH, 24); ctx.stroke();
-    }
-
-    function drawCard(saveHist = true) {
-      if (saveHist) pushHistory();
-      const W = 1200, H = 1200, footerH = 115;
-      const tpl = TEMPLATES.find(t => t.id === state.template) || TEMPLATES[0];
-
-      ctx.fillStyle = tpl.bg;
-      ctx.fillRect(0, 0, W, H);
-      ctx.fillStyle = tpl.footerBg;
-      ctx.fillRect(0, H - footerH, W, footerH);
-
-      const words = state.headline.trim().split(/\s+/).filter(Boolean);
-      let activeSize = state.fontSize;
-      if (state.lineMode === '1line') {
-        ctx.font = `700 ${activeSize}px "${state.fontFamily}", sans-serif`;
-        const fullW = ctx.measureText(words.join(' ')).width;
-        if (fullW > W - 120) activeSize = Math.max(30, Math.floor(activeSize * ((W - 120) / fullW)));
-      }
-      const lines = getWrappedLines(words, W - 140, activeSize);
-      const lineStep = activeSize * state.lineHeight;
-
-      let textStartY = 65;
-      if (tpl.layout === 'photo-top') {
-        drawPhotoInBox(65, 55, W - 130, 560);
-        textStartY = 645;
-      }
-
-      if (state.badge.trim()) {
-        ctx.font = `700 26px "${state.fontFamily}", sans-serif`;
-        const bw = ctx.measureText(state.badge).width + 52;
-        ctx.fillStyle = tpl.badgeBg;
-        drawRoundedRect((W - bw) / 2, textStartY, bw, 48, 24); ctx.fill();
-        ctx.fillStyle = tpl.badgeText;
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText(state.badge, W / 2, textStartY + 25);
-        textStartY += 68;
-      }
-
-      ctx.save();
-      if (state.textShadow) { ctx.shadowColor = 'rgba(0,0,0,0.4)'; ctx.shadowBlur = 12; ctx.shadowOffsetY = 4; }
-      ctx.font = `700 ${activeSize}px "${state.fontFamily}", "Hind Siliguri", sans-serif`;
+      if (state.textShadow) { ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 10; ctx.shadowOffsetY = 3; }
+      ctx.font = `700 ${fontSize}px "${state.fontFamily}", "Hind Siliguri", sans-serif`;
       ctx.textBaseline = 'top';
-      lines.forEach((lineItems, lIdx) => {
-        const lineText = lineItems.map(i => i.word).join(' ');
-        let cursorX = (W - ctx.measureText(lineText).width) / 2;
-        const yPos = textStartY + lIdx * lineStep;
+
+      lines.forEach((lineItems, li) => {
+        const lineStr = lineItems.map(i => i.word).join(' ');
+        const lw = ctx.measureText(lineStr).width;
+        let cx = align === 'center' ? x + (maxW - lw) / 2 : (align === 'right' ? x + maxW - lw : x);
+        const cy = y + li * step;
         lineItems.forEach(item => {
-          ctx.fillStyle = state.highlightedIndices.includes(item.idx) ? state.highlightColor : state.textColor;
+          ctx.fillStyle = (useHighlights && state.highlightedIndices.includes(item.idx)) ? hlColor : color;
           ctx.textAlign = 'left';
-          ctx.fillText(item.word, cursorX, yPos);
-          cursorX += ctx.measureText(item.word + ' ').width;
+          ctx.fillText(item.word, cx, cy);
+          cx += ctx.measureText(item.word + ' ').width;
         });
       });
       ctx.restore();
+      return y + lines.length * step;
+    }
 
-      let afterTextY = textStartY + lines.length * lineStep + 10;
-      if (state.subhead.trim()) {
-        ctx.font = `600 30px "${state.fontFamily}", sans-serif`;
-        ctx.fillStyle = state.textColor; ctx.globalAlpha = 0.88;
-        ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-        ctx.fillText(state.subhead, W / 2, afterTextY);
-        ctx.globalAlpha = 1;
-        afterTextY += 48;
+    function drawSpeaker(x, y, nameColor, desigColor, align = 'left') {
+      if (!state.subhead && !state.designation) return y;
+      ctx.save();
+      ctx.textAlign = align; ctx.textBaseline = 'top';
+      if (state.subhead) {
+        ctx.fillStyle = nameColor; ctx.font = `700 32px "${state.fontFamily}", sans-serif`;
+        ctx.fillText(state.subhead, x, y); y += 40;
       }
-
-      if (tpl.layout === 'top-text') {
-        const boxY = afterTextY + 12;
-        const boxH = Math.max(320, (H - footerH - 50) - boxY);
-        drawPhotoInBox(70, boxY, W - 140, boxH);
+      if (state.designation) {
+        ctx.fillStyle = desigColor; ctx.font = `500 22px "${state.fontFamily}", sans-serif`;
+        ctx.fillText(state.designation, x, y); y += 30;
       }
+      ctx.restore();
+      return y;
+    }
 
-      // Footer
-      const fy = H - footerH / 2;
-      ctx.fillStyle = tpl.footerText;
-      ctx.textBaseline = 'middle';
-      ctx.textAlign = 'left'; ctx.font = `600 27px "${state.fontFamily}", sans-serif`;
-      ctx.fillText('📅 ' + getBengaliDate(), 70, fy);
-
-      if (state.footerCta.trim()) {
-        ctx.textAlign = 'center'; ctx.font = `700 27px "${state.fontFamily}", sans-serif`;
-        ctx.fillText('• ' + state.footerCta + ' •', W / 2, fy);
-      }
-
+    function drawLogo(x, y, size = Number(state.logoSize), fallbackText = state.source, textColor = '#0f172a', align = 'right') {
       if (state.logoImg) {
-        const ls = Number(state.logoSize), lx = W - 70 - ls, ly = fy - ls / 2;
+        const lx = align === 'right' ? x - size : (align === 'center' ? x - size / 2 : x);
+        const ly = y - size / 2;
         if (state.logoBadge !== 'none') {
           ctx.save();
-          ctx.fillStyle = state.logoBadge === 'white' ? '#ffffff' : 'rgba(255,255,255,0.7)';
-          drawRoundedRect(lx - 10, ly - 10, ls + 20, ls + 20, 14); ctx.fill();
+          ctx.fillStyle = state.logoBadge === 'white' ? '#ffffff' : 'rgba(255,255,255,0.75)';
+          roundRect(lx - 8, ly - 8, size + 16, size + 16, 14); ctx.fill();
           ctx.restore();
         }
         ctx.save();
-        if (state.logoShape === 'circle') {
-          ctx.beginPath(); ctx.arc(lx + ls / 2, ly + ls / 2, ls / 2, 0, Math.PI * 2); ctx.clip();
-        } else if (state.logoShape === 'rounded') {
-          drawRoundedRect(lx, ly, ls, ls, 20); ctx.clip();
-        } else if (state.logoShape === 'square') {
-          drawRoundedRect(lx, ly, ls, ls, 0); ctx.clip();
-        }
-        const r = Math.min(ls / state.logoImg.width, ls / state.logoImg.height);
+        if (state.logoShape === 'circle') { ctx.beginPath(); ctx.arc(lx + size / 2, ly + size / 2, size / 2, 0, Math.PI * 2); ctx.clip(); }
+        else if (state.logoShape === 'rounded') { roundRect(lx, ly, size, size, 18); ctx.clip(); }
+        else if (state.logoShape === 'square') { roundRect(lx, ly, size, size, 0); ctx.clip(); }
+        const r = Math.min(size / state.logoImg.width, size / state.logoImg.height);
         const rw = state.logoImg.width * r, rh = state.logoImg.height * r;
-        ctx.drawImage(state.logoImg, lx + (ls - rw) / 2, ly + (ls - rh) / 2, rw, rh);
+        ctx.drawImage(state.logoImg, lx + (size - rw) / 2, ly + (size - rh) / 2, rw, rh);
         ctx.restore();
-      } else {
-        ctx.textAlign = 'right'; ctx.font = `700 28px "${state.fontFamily}", sans-serif`;
-        ctx.fillText(state.source, W - 70, fy);
+      } else if (fallbackText) {
+        ctx.save();
+        ctx.fillStyle = textColor; ctx.font = `700 24px "${state.fontFamily}", sans-serif`;
+        ctx.textAlign = align; ctx.textBaseline = 'middle';
+        ctx.fillText(fallbackText, x, y);
+        ctx.restore();
+      }
+    }
+
+    function drawBadgePill(x, y, bg, fg, align = 'left') {
+      if (!state.badge.trim()) return;
+      ctx.save();
+      ctx.font = `700 24px "${state.fontFamily}", sans-serif`;
+      const bw = ctx.measureText(state.badge).width + 44;
+      const bx = align === 'center' ? x - bw / 2 : x;
+      ctx.fillStyle = bg; roundRect(bx, y, bw, 44, 22); ctx.fill();
+      ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(state.badge, bx + bw / 2, y + 23);
+      ctx.restore();
+    }
+
+    // RENDER ALL 31 TEMPLATES
+    function drawCard(saveHist = true) {
+      if (saveHist) pushHistory();
+      const W = 1200, H = state.canvasHeight;
+      if (canvas.width !== W || canvas.height !== H) { canvas.width = W; canvas.height = H; }
+      document.getElementById('fetchStatus').textContent = `${W} × ${H} px`;
+
+      const id = state.template;
+      const tplObj = TEMPLATES.find(t => t.id === id) || TEMPLATES[0];
+      ctx.clearRect(0, 0, W, H);
+
+      if (id === 'nbr-quote') {
+        ctx.fillStyle = '#f1f5f9'; ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = '#a3e635'; ctx.lineWidth = 14;
+        ctx.beginPath(); ctx.arc(850, 620, 290, 0, Math.PI * 2); ctx.stroke();
+        drawPhoto(40, 140, 560, 1020, 'round', 24, '#e2e8f0');
+        ctx.fillStyle = '#831843'; roundRect(450, 380, 690, 370, 20); ctx.fill();
+        ctx.fillStyle = '#a3e635'; ctx.font = '800 130px serif'; ctx.fillText('“', 445, 420);
+        drawTextBlock(state.headline, 500, 445, 595, state.fontSize, 'left');
+        ctx.fillStyle = '#ffffff'; roundRect(580, 910, 530, 130, 18); ctx.fill();
+        drawSpeaker(620, 938, '#0f172a', '#475569');
+        drawLogo(W - 85, 85, 80, '', '#0f172a', 'right');
+      }
+
+      else if (id === 'speech-bubble') {
+        const g = ctx.createLinearGradient(0, 0, W, H);
+        g.addColorStop(0, '#431407'); g.addColorStop(1, '#1c0d04');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        drawPhoto(480, 140, 680, H - 140, 'round', 20, '#292524');
+        const fg = ctx.createLinearGradient(440, 0, 740, 0);
+        fg.addColorStop(0, '#2c1106'); fg.addColorStop(1, 'rgba(44,17,6,0)');
+        ctx.fillStyle = fg; ctx.fillRect(440, 0, 320, H);
+        ctx.fillStyle = '#ffffff'; roundRect(75, 160, 320, 110, 18); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(120, 270); ctx.lineTo(100, 325); ctx.lineTo(175, 270); ctx.fill();
+        ctx.fillStyle = '#1c0d04'; ctx.font = `800 44px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText(state.badge || 'উক্তি', 235, 218);
+        drawTextBlock(state.headline, 75, 430, 560, state.fontSize, 'left');
+        ctx.fillStyle = '#fb923c'; ctx.fillRect(75, H - 250, 100, 5);
+        drawSpeaker(75, H - 220, '#ffffff', '#fdba74');
+        drawLogo(W - 80, 80, 80, state.source, '#ffffff', 'right');
+      }
+
+      else if (id === 'chamfered-geo') {
+        ctx.fillStyle = '#f3f4f6'; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = '#b91c1c'; roundRect(660, 140, 480, 480, 28); ctx.fill();
+        drawPhoto(550, 240, 570, 820, 'round', 24, '#cbd5e1');
+        ctx.fillStyle = '#b91c1c'; chamferRect(55, 310, 640, 610, 48); ctx.fill();
+        ctx.fillStyle = '#facc15'; roundRect(105, 360, 76, 76, 38); ctx.fill();
+        ctx.fillStyle = '#0f172a'; ctx.font = '800 64px serif'; ctx.textAlign = 'center'; ctx.fillText('“', 143, 425);
+        drawTextBlock(state.headline, 105, 470, 540, state.fontSize, 'left');
+        ctx.fillStyle = '#0f172a'; roundRect(105, 815, 480, 74, 10); ctx.fill();
+        drawSpeaker(130, 826, '#ffffff', '#facc15');
+        ctx.fillStyle = '#0f172a'; ctx.font = `600 24px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'left'; ctx.fillText('📅 ' + getBengaliDate(), 65, H - 55);
+        drawLogo(W - 65, H - 55, 75, state.source, '#b91c1c', 'right');
+      }
+
+      else if (id === 'exec-green') {
+        ctx.fillStyle = '#f1f5f9'; ctx.fillRect(0, 0, W, H);
+        drawPhoto(540, 120, 600, 960, 'round', 24, '#e2e8f0');
+        ctx.fillStyle = '#1e3a2f'; roundRect(65, 290, 600, 500, 24); ctx.fill();
+        ctx.fillStyle = '#22c55e'; ctx.font = '800 120px serif'; ctx.fillText('“', 75, 250);
+        drawTextBlock(state.headline, 115, 360, 500, state.fontSize, 'left');
+        drawSpeaker(75, 840, '#0f172a', '#475569');
+        drawLogo(105, 85, 75, state.source, '#1e3a2f', 'left');
+      }
+
+      else if (id === 'qa-split') {
+        ctx.fillStyle = '#f8fafc'; ctx.fillRect(0, 0, W, 620);
+        ctx.fillStyle = '#e2e8f0'; roundRect(70, 110, 320, 420, 24); ctx.fill();
+        ctx.fillStyle = '#1e293b'; ctx.font = '800 160px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('?', 230, 370);
+        ctx.fillStyle = '#ffffff'; ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 3;
+        roundRect(430, 110, 700, 400, 28); ctx.fill(); ctx.stroke();
+        drawTextBlock(state.question || 'আপনার প্রশ্ন এখানে লিখুন?', 475, 190, 610, 46, 'center', '#0f172a', '#2563eb', false);
+        const g = ctx.createLinearGradient(0, 620, 0, H);
+        g.addColorStop(0, '#450a0a'); g.addColorStop(1, '#1e1b4b');
+        ctx.fillStyle = g; ctx.fillRect(0, 620, W, H - 620);
+        ctx.fillStyle = '#facc15'; ctx.fillRect(0, 616, W, 10);
+        drawPhoto(640, 670, 500, H - 740, 'round', 24, '#334155');
+        drawTextBlock(state.headline, 70, 720, 530, state.fontSize, 'left', '#ffffff', '#facc15');
+        drawSpeaker(70, H - 200, '#facc15', '#e2e8f0');
+        drawLogo(W - 70, H - 55, 70, state.source, '#ffffff', 'right');
+      }
+
+      else if (id === 'press-halftone') {
+        ctx.fillStyle = '#f8fafc'; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = 'rgba(15,23,42,0.06)';
+        for (let dx = 30; dx < W; dx += 40) for (let dy = 30; dy < H; dy += 40) {
+          ctx.beginPath(); ctx.arc(dx, dy, 3, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.fillStyle = '#ea580c'; ctx.beginPath(); ctx.arc(920, 560, 320, 0, Math.PI * 2); ctx.fill();
+        drawPhoto(560, 180, 570, 910, 'round', 24, '#e2e8f0');
+        ctx.fillStyle = '#ea580c'; ctx.font = '800 120px serif'; ctx.fillText('“', 70, 290);
+        drawTextBlock(state.headline, 75, 360, 500, state.fontSize, 'left');
+        drawSpeaker(75, 860, '#0f172a', '#64748b');
+        ctx.fillStyle = '#ea580c'; ctx.fillRect(0, H - 90, W, 90);
+        ctx.fillStyle = '#ffffff'; ctx.font = `700 28px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'center'; ctx.fillText(state.footerCta + '  •  ' + state.source, W / 2, H - 35);
+        drawLogo(110, 80, 75, '', '#0f172a', 'left');
+      }
+
+      else if (id === 'literary-cream') {
+        ctx.fillStyle = '#f5f5f4'; ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = '#d6d3d1'; ctx.lineWidth = 4; ctx.strokeRect(45, 45, W - 90, H - 90);
+        ctx.fillStyle = '#78716c'; ctx.font = `600 24px "${state.fontFamily}",sans-serif`;
+        ctx.fillText(state.badge || 'সাহিত্য ও উক্তি', 90, 110);
+        drawTextBlock(state.headline, 110, 280, W - 220, state.fontSize, 'center');
+        drawPhoto(640, H - 620, 480, 540, 'round', 24, '#e7e5e4');
+        drawSpeaker(100, H - 300, '#1c1917', '#57534e');
+        ctx.fillStyle = '#dc2626'; ctx.font = '800 130px serif'; ctx.fillText('”', 460, H - 240);
+        drawLogo(W - 95, 95, 75, state.source, '#1c1917', 'right');
+      }
+
+      else if (id === 'neon-magenta') {
+        const g = ctx.createRadialGradient(850, 560, 60, 700, 580, 750);
+        g.addColorStop(0, '#c026d3'); g.addColorStop(0.55, '#4a044e'); g.addColorStop(1, '#09090b');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        drawPhoto(570, 140, 570, 960, 'round', 28, '#2e1065');
+        ctx.fillStyle = '#f472b6'; ctx.font = '800 120px serif'; ctx.fillText('“', 70, 270);
+        drawTextBlock(state.headline, 75, 360, 510, state.fontSize, 'left');
+        drawSpeaker(75, H - 200, '#ffffff', '#f472b6');
+        drawLogo(110, H - 80, 75, state.source, '#ffffff', 'left');
+      }
+
+      else if (id === 'classic-red-breaking') {
+        ctx.fillStyle = '#7f1d1d'; ctx.fillRect(0, 0, W, H);
+        const endY = drawTextBlock(state.headline, 70, 65, W - 140, state.fontSize, 'center');
+        const py = Math.max(240, endY + 25);
+        drawPhoto(65, py, W - 130, H - 155 - py - 25, 'round', 20, '#450a0a');
+        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 6;
+        roundRect(65, py, W - 130, H - 155 - py - 25, 20); ctx.stroke();
+        ctx.fillStyle = '#ffffff'; ctx.fillRect(0, H - 155, W, 155);
+        ctx.fillStyle = '#dc2626'; roundRect(W / 2 - 180, H - 135, 360, 52, 26); ctx.fill();
+        ctx.fillStyle = '#ffffff'; ctx.font = `700 26px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'center'; ctx.fillText(state.footerCta || 'বিস্তারিত কমেন্টে', W / 2, H - 102);
+        ctx.fillStyle = '#0f172a'; ctx.textAlign = 'left'; ctx.font = `600 25px "${state.fontFamily}",sans-serif`;
+        ctx.fillText('📅 ' + getBengaliDate(), 65, H - 40);
+        drawLogo(W - 65, H - 45, 70, state.source, '#7f1d1d', 'right');
+      }
+
+      else if (id === 'full-bleed-dark') {
+        drawPhoto(0, 0, W, H, 'rect', 0, '#1e293b');
+        const g = ctx.createLinearGradient(0, H * 0.35, 0, H);
+        g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(0.6, 'rgba(2,6,23,0.85)'); g.addColorStop(1, '#020617');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        drawBadgePill(65, 65, '#dc2626', '#ffffff', 'left');
+        drawLogo(W - 65, 85, 80, '', '#ffffff', 'right');
+        drawTextBlock(state.headline, 65, H - 360, W - 130, state.fontSize, 'left');
+        ctx.fillStyle = 'rgba(255,255,255,0.25)'; ctx.fillRect(65, H - 100, W - 130, 2);
+        ctx.fillStyle = '#cbd5e1'; ctx.font = `600 25px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'left'; ctx.fillText(getBengaliDate() + '  •  ' + state.footerCta, 65, H - 52);
+        ctx.textAlign = 'right'; ctx.fillText(state.source, W - 65, H - 52);
+      }
+
+      else if (id === 'tv-broadcast') {
+        ctx.fillStyle = '#020617'; ctx.fillRect(0, 0, W, H);
+        drawBadgePill(65, 45, '#dc2626', '#ffffff', 'left');
+        drawLogo(W - 65, 68, 75, '', '#ffffff', 'right');
+        drawPhoto(65, 115, W - 130, H - 580, 'rect', 0, '#1e293b');
+        ctx.strokeStyle = '#eab308'; ctx.lineWidth = 6; ctx.strokeRect(65, 115, W - 130, H - 580);
+        drawTextBlock(state.headline, 70, H - 425, W - 140, state.fontSize, 'center');
+        ctx.fillStyle = '#eab308'; ctx.fillRect(0, H - 90, W, 90);
+        ctx.fillStyle = '#020617'; ctx.font = `700 28px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'center'; ctx.fillText(getBengaliDate() + '  |  ' + state.footerCta + '  |  ' + state.source, W / 2, H - 36);
+      }
+
+      else if (id === 'editorial-broadsheet') {
+        ctx.fillStyle = '#faf7f2'; ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = '#1c1917'; ctx.lineWidth = 4; ctx.strokeRect(40, 40, W - 80, H - 80);
+        ctx.fillStyle = '#dc2626'; ctx.font = `700 26px "${state.fontFamily}",sans-serif`;
+        ctx.fillText(state.badge || 'সম্পাদকীয়', 75, 92);
+        ctx.fillStyle = '#57534e'; ctx.textAlign = 'right'; ctx.fillText(getBengaliDate(), W - 75, 92);
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#1c1917'; ctx.fillRect(70, 115, W - 140, 3);
+        drawPhoto(70, 140, W - 140, H - 640, 'rect', 0, '#e7e5e4');
+        ctx.strokeStyle = '#d6d3d1'; ctx.lineWidth = 4; ctx.strokeRect(70, 140, W - 140, H - 640);
+        drawTextBlock(state.headline, 75, H - 465, W - 150, state.fontSize, 'center');
+        ctx.fillStyle = '#1c1917'; ctx.fillRect(70, H - 135, W - 140, 65);
+        ctx.fillStyle = '#ffffff'; ctx.font = `700 26px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'center'; ctx.fillText(state.footerCta + '  •  ' + state.source, W / 2, H - 94);
+      }
+
+      else if (id === 'emerald-framed') {
+        ctx.fillStyle = '#022c22'; ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = 'rgba(255,255,255,0.4)'; ctx.lineWidth = 4; ctx.strokeRect(40, 40, W - 80, H - 80);
+        drawBadgePill(75, 75, '#eab308', '#022c22', 'left');
+        drawLogo(W - 75, 95, 75, '', '#ffffff', 'right');
+        drawPhoto(75, 145, W - 150, H - 610, 'round', 12, '#064e3b');
+        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 4; roundRect(75, 145, W - 150, H - 610, 12); ctx.stroke();
+        drawTextBlock(state.headline, 80, H - 430, W - 160, state.fontSize, 'center');
+        ctx.fillStyle = '#10b981'; roundRect(W / 2 - 220, H - 110, 440, 52, 26); ctx.fill();
+        ctx.fillStyle = '#022c22'; ctx.font = `700 26px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'center'; ctx.fillText(state.footerCta + ' • ' + state.source, W / 2, H - 76);
+      }
+
+      else if (id === 'classic-spotlight-quote') {
+        const g = ctx.createLinearGradient(0, 0, 0, H);
+        g.addColorStop(0, '#0f172a'); g.addColorStop(1, '#1e1b4b');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        drawPhoto(75, 95, W - 150, H - 640, 'round', 18, '#334155');
+        ctx.strokeStyle = '#fb923c'; ctx.lineWidth = 4; roundRect(75, 95, W - 150, H - 640, 18); ctx.stroke();
+        const qy = 95 + (H - 640);
+        ctx.fillStyle = '#fb923c'; ctx.beginPath(); ctx.arc(W / 2, qy, 42, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#0f172a'; ctx.font = '800 66px serif'; ctx.textAlign = 'center'; ctx.fillText('“', W / 2, qy + 35);
+        drawTextBlock(state.headline, 80, qy + 80, W - 160, state.fontSize, 'center');
+        drawSpeaker(W / 2, H - 155, '#fb923c', '#cbd5e1', 'center');
+        drawLogo(W - 75, H - 65, 65, state.source, '#94a3b8', 'right');
+      }
+
+      else if (id === 'split-header-badge') {
+        ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = '#2563eb'; ctx.fillRect(0, 0, W, 32);
+        drawBadgePill(W / 2, 60, '#2563eb', '#ffffff', 'center');
+        drawPhoto(75, 130, W - 150, H - 640, 'round', 16, '#e2e8f0');
+        drawTextBlock(state.headline, 75, H - 470, W - 150, state.fontSize, 'center');
+        ctx.fillStyle = '#020617'; ctx.fillRect(0, H - 100, W, 100);
+        ctx.fillStyle = '#ffffff'; ctx.font = `600 26px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'left'; ctx.fillText(getBengaliDate(), 70, H - 40);
+        ctx.textAlign = 'center'; ctx.fillText(state.footerCta, W / 2, H - 40);
+        drawLogo(W - 70, H - 50, 70, state.source, '#38bdf8', 'right');
+      }
+
+      else if (id === 'wave-editorial') {
+        ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = '#6d28d9';
+        ctx.beginPath(); ctx.moveTo(0, H); ctx.lineTo(0, H - 220);
+        ctx.bezierCurveTo(350, H - 180, 520, H - 580, W, H - 640);
+        ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#7c3aed'; ctx.font = '800 130px serif'; ctx.fillText('“', 80, 190);
+        drawTextBlock(state.headline, 85, 290, 740, state.fontSize, 'left');
+        drawSpeaker(85, H - 460, '#0f172a', '#64748b');
+        ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.arc(870, H - 350, 235, 0, Math.PI * 2); ctx.fill();
+        drawPhoto(650, H - 570, 440, 440, 'circle', 0, '#ddd6fe');
+        drawLogo(W - 80, H - 60, 70, state.source, '#ffffff', 'right');
+      }
+
+      else if (id === 'violet-lime') {
+        const g = ctx.createLinearGradient(0, 0, W, H);
+        g.addColorStop(0, '#4c1d95'); g.addColorStop(1, '#6d28d9');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = '#ffffff'; roundRect(110, 220, W - 220, H - 420, 32); ctx.fill();
+        ctx.fillStyle = '#a3e635'; ctx.font = '800 140px serif'; ctx.fillText('“', 85, 210);
+        ctx.fillText('”', W - 170, H - 185);
+        ctx.fillStyle = '#a3e635'; ctx.beginPath(); ctx.arc(920, 340, 165, 0, Math.PI * 2); ctx.fill();
+        drawPhoto(765, 185, 310, 310, 'circle', 0, '#ede9fe');
+        drawSpeaker(170, 310, '#0f172a', '#64748b');
+        drawTextBlock(state.headline, 170, 520, W - 340, state.fontSize, 'left');
+        ctx.fillStyle = '#0f172a'; roundRect(170, H - 300, 320, 54, 27); ctx.fill();
+        ctx.fillStyle = '#a3e635'; ctx.font = `700 24px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'center'; ctx.fillText(state.footerCta || 'বিস্তারিত জানুন', 330, H - 266);
+        drawLogo(W / 2, H - 80, 75, state.source, '#ffffff', 'center');
+      }
+
+      else if (id === 'dark-glass-rating') {
+        const g = ctx.createLinearGradient(0, 0, 0, H);
+        g.addColorStop(0, '#020617'); g.addColorStop(1, '#1e3a8a');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = 'rgba(30,58,138,0.48)'; ctx.strokeStyle = 'rgba(56,189,248,0.35)'; ctx.lineWidth = 3;
+        roundRect(100, 210, W - 200, H - 410, 32); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = '#2563eb'; ctx.beginPath(); ctx.arc(140, 230, 46, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#ffffff'; ctx.font = '800 66px serif'; ctx.textAlign = 'center'; ctx.fillText('“', 140, 266);
+        ctx.fillStyle = '#38bdf8'; ctx.beginPath(); ctx.arc(900, 310, 165, 0, Math.PI * 2); ctx.fill();
+        drawPhoto(745, 155, 310, 310, 'circle', 0, '#1e293b');
+        drawSpeaker(165, 325, '#ffffff', '#93c5fd');
+        ctx.fillStyle = '#facc15'; ctx.font = '40px sans-serif'; ctx.textAlign = 'left';
+        ctx.fillText('★ ★ ★ ★ ★', 165, 445);
+        drawTextBlock(state.headline, 165, 535, W - 330, state.fontSize, 'left');
+        ctx.fillStyle = '#ffffff'; roundRect(165, H - 300, 300, 52, 26); ctx.fill();
+        ctx.fillStyle = '#0f172a'; ctx.font = `700 23px "${state.fontFamily}",sans-serif`;
+        ctx.textAlign = 'center'; ctx.fillText(state.footerCta || 'মতামত দিন', 315, H - 266);
+        drawLogo(W / 2, H - 80, 75, state.source, '#93c5fd', 'center');
+      }
+
+      else if (id === 'gradient-drama') {
+        const g = ctx.createLinearGradient(0, 0, W, H);
+        g.addColorStop(0, '#1d4ed8'); g.addColorStop(1, '#0f172a');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        drawPhoto(470, 240, 690, H - 240, 'round', 24, '#1e3a8a');
+        const fg = ctx.createLinearGradient(420, 0, 740, 0);
+        fg.addColorStop(0, '#163694'); fg.addColorStop(1, 'rgba(22,54,148,0)');
+        ctx.fillStyle = fg; ctx.fillRect(420, 0, 340, H);
+        drawBadgePill(75, 75, 'rgba(255,255,255,0.18)', '#ffffff', 'left');
+        ctx.fillStyle = '#facc15'; ctx.font = '800 120px serif'; ctx.fillText('“', 70, 240);
+        drawTextBlock(state.headline, 75, 340, 560, state.fontSize, 'left');
+        drawSpeaker(75, H - 220, '#ffffff', '#facc15');
+        drawLogo(W - 75, 95, 75, state.source, '#ffffff', 'right');
+      }
+
+      // আগের ১২টি ক্লাসিক ও মডার্ন টেমপ্লেট
+      else {
+        const footerH = 115;
+        ctx.fillStyle = tplObj.bg || '#064e3b';
+        ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = tplObj.footerBg || '#ffffff';
+        ctx.fillRect(0, H - footerH, W, footerH);
+
+        if (tplObj.classicLayout === 'photo-top') {
+          drawPhoto(65, 55, W - 130, 550, 'round', 24, '#1e293b');
+          ctx.strokeStyle = 'rgba(255,255,255,0.25)'; ctx.lineWidth = 4;
+          roundRect(65, 55, W - 130, 550, 24); ctx.stroke();
+          let ty = 635;
+          if (state.badge.trim()) { drawBadgePill(W / 2, ty, tplObj.badgeBg, tplObj.badgeText, 'center'); ty += 64; }
+          const endY = drawTextBlock(state.headline, 70, ty, W - 140, state.fontSize, 'center');
+          if (state.subhead.trim()) {
+            ctx.fillStyle = state.textColor; ctx.globalAlpha = 0.85;
+            ctx.font = `600 28px "${state.fontFamily}",sans-serif`; ctx.textAlign = 'center';
+            ctx.fillText(state.subhead, W / 2, endY + 12); ctx.globalAlpha = 1;
+          }
+        } else {
+          let ty = 60;
+          if (state.badge.trim()) { drawBadgePill(W / 2, ty, tplObj.badgeBg, tplObj.badgeText, 'center'); ty += 66; }
+          const endY = drawTextBlock(state.headline, 70, ty, W - 140, state.fontSize, 'center');
+          let py = endY + 16;
+          if (state.subhead.trim()) {
+            ctx.fillStyle = state.textColor; ctx.globalAlpha = 0.85;
+            ctx.font = `600 28px "${state.fontFamily}",sans-serif`; ctx.textAlign = 'center';
+            ctx.fillText(state.subhead, W / 2, py); ctx.globalAlpha = 1;
+            py += 46;
+          }
+          const ph = Math.max(300, (H - footerH - 50) - py);
+          drawPhoto(70, py, W - 140, ph, 'round', 24, '#1e293b');
+          ctx.strokeStyle = 'rgba(255,255,255,0.25)'; ctx.lineWidth = 4;
+          roundRect(70, py, W - 140, ph, 24); ctx.stroke();
+        }
+
+        const fy = H - footerH / 2;
+        ctx.fillStyle = tplObj.footerText || '#064e3b';
+        ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+        ctx.font = `600 26px "${state.fontFamily}",sans-serif`;
+        ctx.fillText('📅 ' + getBengaliDate(), 70, fy);
+        if (state.footerCta.trim()) {
+          ctx.textAlign = 'center'; ctx.font = `700 26px "${state.fontFamily}",sans-serif`;
+          ctx.fillText('• ' + state.footerCta + ' •', W / 2, fy);
+        }
+        drawLogo(W - 70, fy, Number(state.logoSize), state.source, tplObj.footerText || '#064e3b', 'right');
       }
     }
 
     function renderWordChips() {
-      const box = document.getElementById('wordChipsContainer');
-      box.innerHTML = '';
+      const box = document.getElementById('wordChipsContainer'); box.innerHTML = '';
       state.headline.trim().split(/\s+/).filter(Boolean).forEach((w, i) => {
-        const b = document.createElement('button');
-        b.type = 'button';
+        const b = document.createElement('button'); b.type = 'button';
         b.className = 'word-chip' + (state.highlightedIndices.includes(i) ? ' selected' : '');
         b.textContent = w;
         b.onclick = () => {
@@ -883,14 +1214,14 @@
     }
 
     function clearField(inputId, key) {
-      document.getElementById(inputId).value = '';
-      state[key] = '';
-      drawCard();
+      document.getElementById(inputId).value = ''; state[key] = ''; drawCard();
     }
 
     function syncInputsFromState() {
       document.getElementById('headlineInput').value = state.headline;
       document.getElementById('subheadInput').value = state.subhead;
+      document.getElementById('designationInput').value = state.designation;
+      document.getElementById('questionInput').value = state.question;
       document.getElementById('badgeInput').value = state.badge;
       document.getElementById('footerCtaInput').value = state.footerCta;
       document.getElementById('sourceInput').value = state.source;
@@ -898,14 +1229,20 @@
       document.getElementById('fontSizeVal').textContent = state.fontSize + ' px';
     }
 
-    // Bind Text & Style Controls
+    // Input Bindings
     document.getElementById('headlineInput').oninput = e => { state.headline = e.target.value; state.highlightedIndices = []; renderWordChips(); drawCard(); };
     document.getElementById('clearHighlightsBtn').onclick = () => { state.highlightedIndices = []; renderWordChips(); drawCard(); };
     document.getElementById('subheadInput').oninput = e => { state.subhead = e.target.value; drawCard(); };
+    document.getElementById('designationInput').oninput = e => { state.designation = e.target.value; drawCard(); };
+    document.getElementById('questionInput').oninput = e => { state.question = e.target.value; drawCard(); };
     document.getElementById('badgeInput').oninput = e => { state.badge = e.target.value; drawCard(); };
     document.getElementById('footerCtaInput').oninput = e => { state.footerCta = e.target.value; drawCard(); };
     document.getElementById('sourceInput').oninput = e => { state.source = e.target.value; drawCard(); };
 
+    document.querySelectorAll('#aspectGroup .pill-btn').forEach(b => b.onclick = () => {
+      document.querySelectorAll('#aspectGroup .pill-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active'); state.canvasHeight = Number(b.dataset.h); drawCard();
+    });
     document.querySelectorAll('#lineModeGroup .pill-btn').forEach(b => b.onclick = () => {
       document.querySelectorAll('#lineModeGroup .pill-btn').forEach(x => x.classList.remove('active'));
       b.classList.add('active'); state.lineMode = b.dataset.mode; drawCard();
@@ -922,8 +1259,7 @@
       await ff.load(); document.fonts.add(ff);
       const opt = document.createElement('option'); opt.value = fn; opt.textContent = f.name;
       document.getElementById('fontSelect').appendChild(opt);
-      document.getElementById('fontSelect').value = fn;
-      state.fontFamily = fn; drawCard();
+      document.getElementById('fontSelect').value = fn; state.fontFamily = fn; drawCard();
     };
     document.getElementById('fontSizeRange').oninput = e => { state.fontSize = Number(e.target.value); document.getElementById('fontSizeVal').textContent = state.fontSize + ' px'; drawCard(); };
     document.getElementById('lineHeightRange').oninput = e => { state.lineHeight = Number(e.target.value); document.getElementById('lineHeightVal').textContent = state.lineHeight; drawCard(); };
@@ -934,20 +1270,61 @@
       s.classList.add('active'); state.textColor = s.dataset.color; drawCard();
     });
     document.getElementById('textColorPicker').oninput = e => { state.textColor = e.target.value; drawCard(); };
-
     document.querySelectorAll('#highlightColorSwatches .swatch').forEach(s => s.onclick = () => {
       document.querySelectorAll('#highlightColorSwatches .swatch').forEach(x => x.classList.remove('active'));
       s.classList.add('active'); state.highlightColor = s.dataset.color; drawCard();
     });
     document.getElementById('highlightColorPicker').oninput = e => { state.highlightColor = e.target.value; drawCard(); };
 
-    // Photo & Drag
+    // Photo Upload + Save Default Personal Photo + Drag
+    function setPhotoStatus(msg, type = 'ok') {
+      const el = document.getElementById('defaultPhotoStatus');
+      el.textContent = msg; el.className = 'status-box ' + type;
+    }
+
     document.getElementById('photoUploadInput').onchange = e => {
       const f = e.target.files[0]; if (!f) return;
       const rd = new FileReader();
       rd.onload = ev => { const im = new Image(); im.onload = () => { state.photoImg = im; drawCard(false); }; im.src = ev.target.result; };
       rd.readAsDataURL(f);
     };
+
+    document.getElementById('saveDefaultPhotoBtn').onclick = () => {
+      if (!state.photoImg) return setPhotoStatus('আগে আপনার নিজের ছবিটি আপলোড করুন।', 'err');
+      try {
+        const tmp = document.createElement('canvas');
+        const maxDim = 900;
+        const scale = Math.min(1, maxDim / Math.max(state.photoImg.width, state.photoImg.height));
+        tmp.width = Math.round(state.photoImg.width * scale);
+        tmp.height = Math.round(state.photoImg.height * scale);
+        tmp.getContext('2d').drawImage(state.photoImg, 0, 0, tmp.width, tmp.height);
+        localStorage.setItem('vercel_default_photo', tmp.toDataURL('image/jpeg', 0.85));
+        setPhotoStatus('✅ আপনার ছবি ডিফল্ট হিসেবে সেভ হয়েছে! সব টেমপ্লেটে এখন এটি দেখাবে।', 'ok');
+      } catch (err) {
+        setPhotoStatus('ছবি সেভ করা যায়নি (ফাইল সাইজ অনেক বড়)।', 'err');
+      }
+    };
+
+    document.getElementById('clearDefaultPhotoBtn').onclick = () => {
+      localStorage.removeItem('vercel_default_photo');
+      state.photoImg = null; drawCard(false);
+      setPhotoStatus('ডিফল্ট ছবি মুছে ফেলা হয়েছে।', 'info');
+    };
+
+    function loadDefaultPhotoOnStartup() {
+      const savedData = localStorage.getItem('vercel_default_photo');
+      if (savedData) {
+        const im = new Image();
+        im.onload = () => { if (!state.photoImg) { state.photoImg = im; drawCard(false); } };
+        im.src = savedData;
+      } else {
+        // If user uploads my-photo.jpg to GitHub root, load it automatically
+        const im = new Image();
+        im.onload = () => { if (!state.photoImg) { state.photoImg = im; drawCard(false); } };
+        im.src = '/my-photo.jpg';
+      }
+    }
+
     document.getElementById('photoZoomRange').oninput = e => { state.photoZoom = Number(e.target.value); document.getElementById('photoZoomVal').textContent = Math.round(state.photoZoom * 100) + '%'; drawCard(); };
     document.getElementById('photoXRange').oninput = e => { state.photoX = e.target.value; drawCard(); };
     document.getElementById('photoYRange').oninput = e => { state.photoY = e.target.value; drawCard(); };
@@ -956,14 +1333,13 @@
       document.getElementById('photoZoomRange').value = 1; document.getElementById('photoXRange').value = 0; document.getElementById('photoYRange').value = 0;
       document.getElementById('photoZoomVal').textContent = '100%'; drawCard();
     };
-
     let drag = false, dx = 0, dy = 0, sx = 0, sy = 0;
     canvas.addEventListener('pointerdown', e => { if (!state.photoImg) return; drag = true; dx = e.clientX; dy = e.clientY; sx = Number(state.photoX); sy = Number(state.photoY); });
     window.addEventListener('pointermove', e => {
       if (!drag) return;
       const sc = 1200 / canvas.getBoundingClientRect().width;
-      state.photoX = Math.max(-400, Math.min(400, Math.round(sx + (e.clientX - dx) * sc)));
-      state.photoY = Math.max(-400, Math.min(400, Math.round(sy + (e.clientY - dy) * sc)));
+      state.photoX = Math.max(-450, Math.min(450, Math.round(sx + (e.clientX - dx) * sc)));
+      state.photoY = Math.max(-450, Math.min(450, Math.round(sy + (e.clientY - dy) * sc)));
       document.getElementById('photoXRange').value = state.photoX;
       document.getElementById('photoYRange').value = state.photoY;
       drawCard(false);
@@ -987,21 +1363,27 @@
     });
     document.getElementById('logoSizeRange').oninput = e => { state.logoSize = e.target.value; drawCard(); };
 
-    // Templates Grid + Search + Filter
+    // Templates UI
     let activeCat = 'all', tplQuery = '';
+    const catLabels = { quote: 'উক্তি', breaking: 'ব্রেকিং', news: 'খবর', classic: 'ক্লাসিক' };
     function renderTemplates() {
-      const grid = document.getElementById('templateGrid');
-      grid.innerHTML = '';
+      const grid = document.getElementById('templateGrid'); grid.innerHTML = '';
       TEMPLATES.filter(t => (activeCat === 'all' || t.cat === activeCat) && t.name.includes(tplQuery)).forEach(t => {
         const div = document.createElement('div');
         div.className = 'tpl-card' + (state.template === t.id ? ' active' : '');
-        const grad = t.layout === 'photo-top'
-          ? `linear-gradient(180deg, #334155 48%, ${t.bg} 48%, ${t.bg} 85%, ${t.footerBg} 85%)`
-          : `linear-gradient(180deg, ${t.bg} 45%, #334155 45%, #334155 85%, ${t.footerBg} 85%)`;
-        div.innerHTML = `<div class="tpl-preview" style="background:${grad};border:1px solid #cbd5e1;"></div>${t.name}`;
+        div.innerHTML = `<div class="tpl-preview" style="background:${t.preview};"></div>
+          <div>${t.name}</div>
+          <div class="tpl-meta"><span>${catLabels[t.cat] || 'কার্ড'}</span><span>১২০০×${t.h === 1500 ? '১৫০০' : '১২০০'}</span></div>`;
         div.onclick = () => {
-          state.template = t.id; state.textColor = t.text;
-          renderTemplates(); drawCard();
+          state.template = t.id;
+          state.canvasHeight = t.h;
+          state.textColor = t.text;
+          state.highlightColor = t.hl;
+          state.fontFamily = t.font;
+          state.fontSize = t.size;
+          document.getElementById('fontSelect').value = t.font;
+          document.querySelectorAll('#aspectGroup .pill-btn').forEach(b => b.classList.toggle('active', Number(b.dataset.h) === t.h));
+          syncInputsFromState(); renderTemplates(); drawCard();
         };
         grid.appendChild(div);
       });
@@ -1012,79 +1394,55 @@
     });
     document.getElementById('tplSearchInput').oninput = e => { tplQuery = e.target.value.trim(); renderTemplates(); };
 
-    // Fetch News via Vercel Backend (/api/news & /api/image)
+    // Fetch News via Vercel Backend
     async function fetchNewsLink() {
       let url = document.getElementById('newsUrlInput').value.trim();
       if (!url) return alert('দয়া করে একটি নিউজের লিংক দিন।');
       if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
-
       const status = document.getElementById('fetchStatus');
       status.textContent = 'নিউজ আনা হচ্ছে...';
-
       try {
         const res = await fetch('/api/news?url=' + encodeURIComponent(url));
         const data = await res.json();
-
         if (data.title) {
           state.headline = data.title;
           document.getElementById('headlineInput').value = data.title;
-          state.highlightedIndices = [];
-          renderWordChips();
+          state.highlightedIndices = []; renderWordChips();
         }
-        if (data.publisher) {
-          state.source = data.publisher;
-          document.getElementById('sourceInput').value = data.publisher;
-        }
-        const combined = [
-          data.title ? ('শিরোনাম: ' + data.title) : '',
-          data.description ? ('সারসংক্ষেপ: ' + data.description) : '',
-          data.articleText ? ('বিস্তারিত:\n' + data.articleText) : ''
-        ].filter(Boolean).join('\n\n');
+        if (data.publisher) { state.source = data.publisher; document.getElementById('sourceInput').value = data.publisher; }
+        const combined = [data.title ? ('শিরোনাম: ' + data.title) : '', data.description ? ('সারসংক্ষেপ: ' + data.description) : '', data.articleText ? ('বিস্তারিত:\n' + data.articleText) : ''].filter(Boolean).join('\n\n');
         if (combined) document.getElementById('sourceNewsText').value = combined;
 
         if (data.image) {
           const img = new Image();
-          img.onload = () => {
-            state.photoImg = img;
-            state.photoZoom = 1; state.photoX = 0; state.photoY = 0;
-            drawCard();
-            status.textContent = '✅ কার্ড রেডি!';
-          };
+          img.onload = () => { state.photoImg = img; state.photoZoom = 1; state.photoX = 0; state.photoY = 0; drawCard(); status.textContent = '✅ কার্ড রেডি!'; };
           img.onerror = () => { drawCard(); status.textContent = 'শিরোনাম এসেছে (ছবি আপলোড করুন)'; };
           img.src = '/api/image?url=' + encodeURIComponent(data.image);
         } else {
           drawCard();
-          status.textContent = data.ok ? 'শিরোনাম পাওয়া গেছে' : (data.error || 'সাইটটি ব্লক করা—ম্যানুয়ালি লিখুন');
+          status.textContent = data.ok ? 'শিরোনাম পাওয়া গেছে' : (data.error || 'সাইট ব্লক করা—ম্যানুয়ালি লিখুন');
         }
-      } catch (e) {
-        status.textContent = 'সার্ভার সংযোগে সমস্যা হয়েছে।';
-      }
+      } catch (e) { status.textContent = 'সার্ভার সংযোগে সমস্যা হয়েছে।'; }
     }
     document.getElementById('fetchBtn').onclick = fetchNewsLink;
 
-    // AI Article Writer via Vercel /api/article
+    // AI Article Writer
     const userKeyInput = document.getElementById('userGeminiKey');
     userKeyInput.value = localStorage.getItem('vercel_user_gemini_key') || '';
     document.getElementById('saveUserKeyBtn').onclick = () => {
       localStorage.setItem('vercel_user_gemini_key', userKeyInput.value.trim());
-      setArticleStatus('ব্যক্তিগত API Key ব্রাউজারে সেভ হয়েছে।', 'ok');
+      setArticleStatus('ব্যক্তিগত API Key সেভ হয়েছে।', 'ok');
     };
-
     function setArticleStatus(msg, type = 'info') {
-      const box = document.getElementById('articleStatus');
-      box.textContent = msg; box.className = 'status-box ' + type;
+      const box = document.getElementById('articleStatus'); box.textContent = msg; box.className = 'status-box ' + type;
     }
-
     async function writeArticleFromNews() {
       switchTab('tab-article', true);
-      const genBtn = document.getElementById('generateArticleBtn');
-      const quickBtn = document.getElementById('quickArticleBtn');
+      const genBtn = document.getElementById('generateArticleBtn'), quickBtn = document.getElementById('quickArticleBtn');
       genBtn.disabled = true; quickBtn.disabled = true;
-
       try {
         let sourceText = document.getElementById('sourceNewsText').value.trim();
         let url = document.getElementById('newsUrlInput').value.trim();
-
         if (!sourceText && url) {
           setArticleStatus('লিংক থেকে নিউজ সংগ্রহ করা হচ্ছে...', 'info');
           if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
@@ -1094,37 +1452,22 @@
           if (sourceText) document.getElementById('sourceNewsText').value = sourceText;
         }
         if (!sourceText) sourceText = 'শিরোনাম: ' + state.headline;
-
         setArticleStatus('AI আর্টিকেল লিখছে, একটু অপেক্ষা করুন...', 'info');
         const res = await fetch('/api/article', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            sourceText,
-            tone: document.getElementById('articleToneSelect').value,
-            userApiKey: userKeyInput.value.trim()
-          })
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ sourceText, tone: document.getElementById('articleToneSelect').value, userApiKey: userKeyInput.value.trim() })
         });
         const data = await res.json();
-        if (data.ok && data.article) {
-          document.getElementById('articleOutput').value = data.article;
-          setArticleStatus('✅ লেখা সম্পন্ন হয়েছে!', 'ok');
-        } else {
-          setArticleStatus('সমস্যা: ' + (data.error || 'ব্যর্থ হয়েছে'), 'err');
-        }
-      } catch (e) {
-        setArticleStatus('নেটওয়ার্ক এরর: ' + e.message, 'err');
-      } finally {
-        genBtn.disabled = false; quickBtn.disabled = false;
-      }
+        if (data.ok && data.article) { document.getElementById('articleOutput').value = data.article; setArticleStatus('✅ লেখা সম্পন্ন হয়েছে!', 'ok'); }
+        else { setArticleStatus('সমস্যা: ' + (data.error || 'ব্যর্থ হয়েছে'), 'err'); }
+      } catch (e) { setArticleStatus('নেটওয়ার্ক এরর: ' + e.message, 'err'); }
+      finally { genBtn.disabled = false; quickBtn.disabled = false; }
     }
-
     document.getElementById('quickArticleBtn').onclick = writeArticleFromNews;
     document.getElementById('generateArticleBtn').onclick = writeArticleFromNews;
     document.getElementById('copyArticleBtn').onclick = () => {
       const txt = document.getElementById('articleOutput').value;
-      if (!txt) return;
-      navigator.clipboard.writeText(txt).then(() => setArticleStatus('📋 কপি হয়েছে!', 'ok'));
+      if (txt) navigator.clipboard.writeText(txt).then(() => setArticleStatus('📋 কপি হয়েছে!', 'ok'));
     };
 
     // Export
@@ -1133,8 +1476,7 @@
       b.classList.add('active'); state.exportFormat = b.dataset.fmt;
     });
     document.getElementById('qualityRange').oninput = e => {
-      state.exportQuality = Number(e.target.value);
-      document.getElementById('qualityVal').textContent = Math.round(state.exportQuality * 100) + '%';
+      state.exportQuality = Number(e.target.value); document.getElementById('qualityVal').textContent = Math.round(state.exportQuality * 100) + '%';
     };
     function downloadCard(fmtForce) {
       const fmt = fmtForce || state.exportFormat;
@@ -1146,22 +1488,18 @@
     document.getElementById('quickDownloadBtn').onclick = () => downloadCard('png');
     document.getElementById('exportDownloadBtn').onclick = () => downloadCard();
 
-    // Saved Work ("আমার কাজ")
+    // Saved Work
     document.getElementById('saveProjectBtn').onclick = () => {
       const list = JSON.parse(localStorage.getItem('vercel_saved_cards') || '[]');
       list.unshift({
-        id: Date.now(), headline: state.headline, subhead: state.subhead,
-        badge: state.badge, footerCta: state.footerCta, source: state.source,
-        template: state.template, highlights: state.highlightedIndices
+        id: Date.now(), headline: state.headline, subhead: state.subhead, designation: state.designation,
+        question: state.question, badge: state.badge, footerCta: state.footerCta, source: state.source,
+        template: state.template, canvasHeight: state.canvasHeight, highlights: state.highlightedIndices
       });
       localStorage.setItem('vercel_saved_cards', JSON.stringify(list.slice(0, 50)));
       alert('কার্ডটি "আমার কাজ"-এ সেভ হয়েছে!');
     };
-
-    function openSavedModal() {
-      renderSavedList();
-      document.getElementById('savedModal').classList.add('open');
-    }
+    function openSavedModal() { renderSavedList(); document.getElementById('savedModal').classList.add('open'); }
     function renderSavedList() {
       const q = document.getElementById('savedSearchInput').value.trim().toLowerCase();
       const list = JSON.parse(localStorage.getItem('vercel_saved_cards') || '[]');
@@ -1169,26 +1507,25 @@
       const filtered = list.filter(i => i.headline.toLowerCase().includes(q));
       grid.innerHTML = filtered.length ? '' : '<p style="color:#64748b;">কোনো সেভ করা কার্ড পাওয়া যায়নি।</p>';
       filtered.forEach(item => {
-        const div = document.createElement('div');
-        div.className = 'saved-item';
+        const div = document.createElement('div'); div.className = 'saved-item';
         div.innerHTML = `<div><strong style="font-size:14px;">${item.headline}</strong>
           <div style="font-size:12px;color:#64748b;margin-top:4px;">টেমপ্লেট: ${item.template}</div></div>
           <div style="display:flex;gap:6px;">
-            <button class="btn btn-primary edit-btn" style="flex:1;">এডিট করুন</button>
+            <button class="btn btn-primary edit-btn" style="flex:1;">এডিট</button>
             <button class="btn btn-danger del-btn">মুছুন</button>
           </div>`;
         div.querySelector('.edit-btn').onclick = () => {
           Object.assign(state, {
-            headline: item.headline, subhead: item.subhead || '', badge: item.badge || '',
-            footerCta: item.footerCta || '', source: item.source || '',
-            template: item.template || 'green-classic', highlightedIndices: item.highlights || []
+            headline: item.headline, subhead: item.subhead || '', designation: item.designation || '',
+            question: item.question || '', badge: item.badge || '', footerCta: item.footerCta || '',
+            source: item.source || '', template: item.template || 'nbr-quote',
+            canvasHeight: item.canvasHeight || 1200, highlightedIndices: item.highlights || []
           });
           enterEditor(); syncInputsFromState(); renderWordChips(); renderTemplates(); drawCard();
           document.getElementById('savedModal').classList.remove('open');
         };
         div.querySelector('.del-btn').onclick = () => {
-          const updated = list.filter(x => x.id !== item.id);
-          localStorage.setItem('vercel_saved_cards', JSON.stringify(updated));
+          localStorage.setItem('vercel_saved_cards', JSON.stringify(list.filter(x => x.id !== item.id)));
           renderSavedList();
         };
         grid.appendChild(div);
@@ -1202,6 +1539,7 @@
     document.fonts.ready.then(() => {
       renderWordChips();
       renderTemplates();
+      loadDefaultPhotoOnStartup();
       drawCard(true);
     });
   </script>
